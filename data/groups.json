@@ -1,37 +1,37 @@
 {
-  "generated_on": "2026-11-30T12:03:59Z",
+  "generated_on": "2026-12-07T11:55:38Z",
   "groups": {
     "hku": {
       "name": "The University of Hong Kong (HKU)",
-      "papers": 20,
-      "total_works_fetched": 28,
+      "papers": 21,
+      "total_works_fetched": 29,
       "top_methods": {
-        "VLM": 8,
-        "RLVR / GRPO": 6,
+        "VLM": 7,
+        "RLVR / GRPO": 5,
         "Preference Optimization": 4,
-        "Video Generation": 3,
+        "Video Generation": 4,
         "Chain-of-Thought": 3,
+        "Long Context": 2,
         "Memory / RAG": 2,
         "Test-time Scaling": 2,
-        "Long Context": 1,
         "Deep Research": 1,
         "Interpretability": 1
       },
       "top_authors": {
-        "Ping Luo": 4,
-        "Limin Wang": 3,
-        "Wenhai Wang": 3,
+        "Ping Luo": 5,
         "Yinan He": 2,
-        "Botian Shi": 2,
-        "Junjun He": 2,
-        "Kaipeng Zhang": 2,
-        "Qiao Yu": 2,
+        "Yi Wang": 2,
+        "Limin Wang": 2,
+        "Wenhai Wang": 2,
+        "Benyou Wang": 2,
+        "Chengyue Wu": 2,
         "Humza Naveed": 1,
-        "Asad Ullah Khan": 1
+        "Asad Ullah Khan": 1,
+        "Shi Qiu": 1
       },
       "years": {
         "2025": 18,
-        "2026": 2
+        "2026": 3
       },
       "recent": [
         {
@@ -39,7 +39,7 @@
           "doi": "https://doi.org/10.1145/3744746",
           "openalex_id": "https://openalex.org/W4411403346",
           "published": "2025-08-18",
-          "citations": 3345,
+          "citations": 3461,
           "methods": [
             "Long Context",
             "Deep Research",
@@ -52,7 +52,7 @@
           "doi": "https://doi.org/10.1145/3689031.3696075",
           "openalex_id": "https://openalex.org/W4403883066",
           "published": "2025-03-30",
-          "citations": 2857,
+          "citations": 2992,
           "methods": [
             "RLVR / GRPO",
             "Preference Optimization",
@@ -65,7 +65,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2504.10479",
           "openalex_id": "https://openalex.org/W4416053382",
           "published": "2025-04-14",
-          "citations": 2518,
+          "citations": 2759,
           "methods": [
             "Test-time Scaling",
             "Preference Optimization",
@@ -80,32 +80,9 @@
           "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.568",
           "openalex_id": "https://openalex.org/W4416034797",
           "published": "2025-01-01",
-          "citations": 1094,
+          "citations": 1237,
           "methods": [
             "Memory / RAG"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "U-KAN Makes Strong Backbone for Medical Image Segmentation and Generation",
-          "doi": "https://doi.org/10.1609/aaai.v39i5.32491",
-          "openalex_id": "https://openalex.org/W4409367393",
-          "published": "2025-04-11",
-          "citations": 835,
-          "methods": [
-            "Interpretability",
-            "Video Generation"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "Dream 7B: Diffusion Large Language Models",
-          "doi": "https://doi.org/10.48550/arxiv.2508.15487",
-          "openalex_id": "https://openalex.org/W4416051103",
-          "published": "2025-08-21",
-          "citations": 829,
-          "methods": [
-            "Video Generation"
           ],
           "benchmarks": []
         },
@@ -114,7 +91,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2503.06749",
           "openalex_id": "https://openalex.org/W4414565054",
           "published": "2026-04-20",
-          "citations": 814,
+          "citations": 935,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought",
@@ -126,11 +103,34 @@
           ]
         },
         {
+          "title": "U-KAN Makes Strong Backbone for Medical Image Segmentation and Generation",
+          "doi": "https://doi.org/10.1609/aaai.v39i5.32491",
+          "openalex_id": "https://openalex.org/W4409367393",
+          "published": "2025-04-11",
+          "citations": 875,
+          "methods": [
+            "Interpretability",
+            "Video Generation"
+          ],
+          "benchmarks": []
+        },
+        {
+          "title": "Dream 7B: Diffusion Large Language Models",
+          "doi": "https://doi.org/10.48550/arxiv.2508.15487",
+          "openalex_id": "https://openalex.org/W4416051103",
+          "published": "2025-08-21",
+          "citations": 866,
+          "methods": [
+            "Video Generation"
+          ],
+          "benchmarks": []
+        },
+        {
           "title": "Beyond the 80/20 Rule: High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning",
           "doi": "https://doi.org/10.52202/085713-3850",
           "openalex_id": "https://openalex.org/W4414898977",
           "published": "2025-01-01",
-          "citations": 729,
+          "citations": 827,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought"
@@ -144,29 +144,18 @@
           "doi": "https://doi.org/10.1109/cvpr52734.2025.01412",
           "openalex_id": "https://openalex.org/W4413147183",
           "published": "2025-06-10",
-          "citations": 675,
+          "citations": 731,
           "methods": [],
           "benchmarks": [
             "COCO"
           ]
         },
         {
-          "title": "Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation",
-          "doi": "https://doi.org/10.1109/cvpr52734.2025.01210",
-          "openalex_id": "https://openalex.org/W4413145497",
-          "published": "2025-06-10",
-          "citations": 644,
-          "methods": [
-            "VLM"
-          ],
-          "benchmarks": []
-        },
-        {
           "title": "Video-R1: Reinforcing Video Reasoning in MLLMs",
           "doi": "https://doi.org/10.52202/085713-3310",
           "openalex_id": "https://openalex.org/W4415063999",
           "published": "2025-01-01",
-          "citations": 639,
+          "citations": 715,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought",
@@ -176,23 +165,31 @@
           "benchmarks": []
         },
         {
-          "title": "Nivolumab plus ipilimumab versus lenvatinib or sorafenib as first-line treatment for unresectable hepatocellular carcinoma (CheckMate 9DW): an open-label, randomised, phase 3 trial",
-          "doi": "https://doi.org/10.1016/s0140-6736(25)00403-9",
-          "openalex_id": "https://openalex.org/W4410206247",
-          "published": "2025-05-01",
-          "citations": 513,
+          "title": "Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation",
+          "doi": "https://doi.org/10.1109/cvpr52734.2025.01210",
+          "openalex_id": "https://openalex.org/W4413145497",
+          "published": "2025-06-10",
+          "citations": 696,
           "methods": [
-            "Safety / Jailbreak",
-            "Quant / Trading"
+            "VLM"
           ],
+          "benchmarks": []
+        },
+        {
+          "title": "Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge",
+          "doi": "https://doi.org/10.48550/arxiv.2410.02736",
+          "openalex_id": "https://openalex.org/W4403885225",
+          "published": "2025-05-01",
+          "citations": 615,
+          "methods": [],
           "benchmarks": []
         }
       ]
     },
     "hkust-gz": {
       "name": "HKUST (Guangzhou)",
-      "papers": 14,
-      "total_works_fetched": 15,
+      "papers": 13,
+      "total_works_fetched": 14,
       "top_methods": {
         "Deep Research": 2,
         "Multi-Agent": 2,
@@ -210,15 +207,15 @@
         "Fan Wang": 2,
         "Sunghun Kim": 2,
         "Yuyu Luo": 2,
-        "Fenglin Liu": 2,
-        "Yining Hua": 2,
-        "Peilin Zhou": 2,
-        "David Andrew Clifton": 2,
         "Pei Cheng": 2,
-        "Jiasi Shen": 1
+        "Jiasi Shen": 1,
+        "Sungju Kim": 1,
+        "Jiayi Zhang": 1,
+        "Jinyu Xiang": 1,
+        "Zhaoyang Yu": 1
       },
       "years": {
-        "2025": 12,
+        "2025": 11,
         "2026": 2
       },
       "recent": [
@@ -227,7 +224,7 @@
           "doi": "https://doi.org/10.1145/3747588",
           "openalex_id": "https://openalex.org/W7125135101",
           "published": "2026-01-21",
-          "citations": 1553,
+          "citations": 1601,
           "methods": [
             "Deep Research"
           ],
@@ -241,7 +238,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2410.10762",
           "openalex_id": "https://openalex.org/W4403571374",
           "published": "2025-05-01",
-          "citations": 956,
+          "citations": 1006,
           "methods": [
             "Search / MCTS",
             "Multi-Agent"
@@ -253,7 +250,7 @@
           "doi": "https://doi.org/10.1109/tkde.2025.3554028",
           "openalex_id": "https://openalex.org/W4408858386",
           "published": "2025-01-01",
-          "citations": 837,
+          "citations": 852,
           "methods": [
             "MoE",
             "Deep Research"
@@ -265,7 +262,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3637037",
           "openalex_id": "https://openalex.org/W4416649973",
           "published": "2025-11-25",
-          "citations": 616,
+          "citations": 641,
           "methods": [],
           "benchmarks": []
         },
@@ -274,7 +271,7 @@
           "doi": "https://doi.org/10.1038/s44222-025-00279-5",
           "openalex_id": "https://openalex.org/W4409235391",
           "published": "2025-04-07",
-          "citations": 477,
+          "citations": 495,
           "methods": [],
           "benchmarks": []
         },
@@ -283,7 +280,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2512.13564",
           "openalex_id": "https://openalex.org/W4417459816",
           "published": "2025-12-15",
-          "citations": 447,
+          "citations": 466,
           "methods": [
             "RLVR / GRPO",
             "Multi-Agent",
@@ -297,7 +294,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3633890",
           "openalex_id": "https://openalex.org/W4416286407",
           "published": "2025-11-17",
-          "citations": 384,
+          "citations": 411,
           "methods": [
             "Preference Optimization",
             "Video Generation"
@@ -309,7 +306,7 @@
           "doi": "https://doi.org/10.1109/tkde.2025.3592032",
           "openalex_id": "https://openalex.org/W4412623423",
           "published": "2025-07-24",
-          "citations": 366,
+          "citations": 399,
           "methods": [],
           "benchmarks": []
         },
@@ -318,7 +315,7 @@
           "doi": "https://doi.org/10.1007/s44267-025-00106-w",
           "openalex_id": "https://openalex.org/W4402501200",
           "published": "2026-01-13",
-          "citations": 334,
+          "citations": 351,
           "methods": [],
           "benchmarks": []
         },
@@ -327,7 +324,7 @@
           "doi": "https://doi.org/10.1609/aaai.v39i18.34067",
           "openalex_id": "https://openalex.org/W4409363714",
           "published": "2025-04-11",
-          "citations": 328,
+          "citations": 335,
           "methods": [
             "Preference Optimization",
             "Quant / Trading"
@@ -339,7 +336,7 @@
           "doi": "https://doi.org/10.1145/3711896.3737413",
           "openalex_id": "https://openalex.org/W4412875469",
           "published": "2025-08-03",
-          "citations": 275,
+          "citations": 286,
           "methods": [
             "KV Cache"
           ],
@@ -350,7 +347,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2407.10805",
           "openalex_id": "https://openalex.org/W4400718844",
           "published": "2025-05-01",
-          "citations": 267,
+          "citations": 273,
           "methods": [
             "Memory / RAG"
           ],
@@ -360,19 +357,19 @@
     },
     "hkust": {
       "name": "Hong Kong University of Science and Technology (HKUST)",
-      "papers": 19,
-      "total_works_fetched": 25,
+      "papers": 20,
+      "total_works_fetched": 26,
       "top_methods": {
         "Preference Optimization": 7,
         "RLVR / GRPO": 5,
         "VLM": 5,
-        "Video Generation": 3,
+        "Video Generation": 4,
+        "World Model": 3,
         "Safety / Jailbreak": 2,
-        "World Model": 2,
         "MoE": 2,
+        "Distillation": 2,
         "Test-time Scaling": 2,
-        "Interpretability": 1,
-        "Distillation": 1
+        "Memory / RAG": 2
       },
       "top_authors": {
         "Junwei Liu": 3,
@@ -388,7 +385,7 @@
       },
       "years": {
         "2025": 18,
-        "2026": 1
+        "2026": 2
       },
       "recent": [
         {
@@ -396,7 +393,7 @@
           "doi": "https://doi.org/10.52202/085713-1362",
           "openalex_id": "https://openalex.org/W4416070669",
           "published": "2025-01-01",
-          "citations": 855,
+          "citations": 919,
           "methods": [
             "RLVR / GRPO",
             "Preference Optimization"
@@ -408,7 +405,7 @@
           "doi": "https://doi.org/10.1145/3770749",
           "openalex_id": "https://openalex.org/W4415207023",
           "published": "2025-11-21",
-          "citations": 808,
+          "citations": 831,
           "methods": [
             "RLVR / GRPO",
             "Preference Optimization",
@@ -422,7 +419,7 @@
           "doi": "https://doi.org/10.1145/3690624.3709179",
           "openalex_id": "https://openalex.org/W4409150456",
           "published": "2025-07-20",
-          "citations": 667,
+          "citations": 686,
           "methods": [],
           "benchmarks": []
         },
@@ -431,7 +428,7 @@
           "doi": "https://doi.org/10.15607/rss.2026.xxii.016",
           "openalex_id": "https://openalex.org/W7126180855",
           "published": "2026-07-13",
-          "citations": 574,
+          "citations": 641,
           "methods": [
             "World Model"
           ],
@@ -442,7 +439,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3613256",
           "openalex_id": "https://openalex.org/W4414432428",
           "published": "2025-09-23",
-          "citations": 557,
+          "citations": 587,
           "methods": [
             "Video Generation"
           ],
@@ -453,7 +450,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3637265",
           "openalex_id": "https://openalex.org/W4416707474",
           "published": "2025-11-26",
-          "citations": 555,
+          "citations": 564,
           "methods": [
             "MoE",
             "VLM"
@@ -465,7 +462,7 @@
           "doi": "https://doi.org/10.1016/j.caeai.2025.100373",
           "openalex_id": "https://openalex.org/W4406818641",
           "published": "2025-01-25",
-          "citations": 448,
+          "citations": 461,
           "methods": [],
           "benchmarks": []
         },
@@ -474,7 +471,7 @@
           "doi": "https://doi.org/10.18653/v1/2025.acl-long.1544",
           "openalex_id": "https://openalex.org/W4412889634",
           "published": "2025-01-01",
-          "citations": 417,
+          "citations": 424,
           "methods": [
             "Preference Optimization",
             "Safety / Jailbreak"
@@ -486,7 +483,7 @@
           "doi": "https://doi.org/10.52202/085713-1037",
           "openalex_id": "https://openalex.org/W4415153693",
           "published": "2025-01-01",
-          "citations": 404,
+          "citations": 424,
           "methods": [
             "RLVR / GRPO",
             "Distillation",
@@ -498,20 +495,11 @@
           ]
         },
         {
-          "title": "MB-TaylorFormer V2: Improved Multi-Branch Linear Transformer Expanded by Taylor Formula for Image Restoration",
-          "doi": "https://doi.org/10.1109/tpami.2025.3559891",
-          "openalex_id": "https://openalex.org/W4409326045",
-          "published": "2025-04-10",
-          "citations": 375,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
           "title": "Improving Video Generation with Human Feedback",
           "doi": "https://doi.org/10.52202/085713-2750",
           "openalex_id": "https://openalex.org/W4406810917",
           "published": "2025-01-01",
-          "citations": 362,
+          "citations": 388,
           "methods": [
             "RLVR / GRPO",
             "Test-time Scaling",
@@ -521,11 +509,20 @@
           "benchmarks": []
         },
         {
+          "title": "MB-TaylorFormer V2: Improved Multi-Branch Linear Transformer Expanded by Taylor Formula for Image Restoration",
+          "doi": "https://doi.org/10.1109/tpami.2025.3559891",
+          "openalex_id": "https://openalex.org/W4409326045",
+          "published": "2025-04-10",
+          "citations": 386,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
           "title": "AREAL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
           "doi": "https://doi.org/10.52202/085713-1218",
           "openalex_id": "https://openalex.org/W4414856864",
           "published": "2025-01-01",
-          "citations": 335,
+          "citations": 353,
           "methods": [
             "RLVR / GRPO",
             "Preference Optimization"
@@ -538,33 +535,32 @@
     },
     "cuhk-shenzhen": {
       "name": "The Chinese University of Hong Kong, Shenzhen (CUHK-SZ)",
-      "papers": 35,
+      "papers": 36,
       "total_works_fetched": 40,
       "top_methods": {
         "Preference Optimization": 5,
         "Memory / RAG": 4,
+        "RLVR / GRPO": 3,
         "VLM": 3,
-        "RLVR / GRPO": 2,
+        "Video Generation": 3,
         "Safety / Jailbreak": 2,
-        "Video Generation": 2,
         "Chain-of-Thought": 1,
-        "Multi-Agent": 1,
-        "Deep Research": 1
+        "Computer Use": 1
       },
       "top_authors": {
         "Benyou Wang": 6,
         "Haizhou Li": 3,
+        "Baoyuan Wu": 3,
         "Chen Zhang": 2,
         "Zhengyang Tang": 2,
         "Zhao Yang": 2,
-        "Yanqing Xu": 2,
-        "Baoyuan Wu": 2,
-        "Rui Zhang": 2,
-        "Lei Zhang": 2,
-        "Zhizheng Wu": 2
+        "Zhizheng Wu": 2,
+        "Yiran Qin": 2,
+        "Jiwen Yu": 2,
+        "Xihui Liu": 2
       },
       "years": {
-        "2025": 32,
+        "2025": 33,
         "2026": 3
       },
       "recent": [
@@ -573,7 +569,7 @@
           "doi": "https://doi.org/10.52202/085713-3310",
           "openalex_id": "https://openalex.org/W4415063999",
           "published": "2025-01-01",
-          "citations": 639,
+          "citations": 715,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought",
@@ -587,7 +583,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2410.07985",
           "openalex_id": "https://openalex.org/W4403365207",
           "published": "2025-05-01",
-          "citations": 388,
+          "citations": 545,
           "methods": [],
           "benchmarks": [
             "GSM8K",
@@ -595,11 +591,20 @@
           ]
         },
         {
+          "title": "SAM2-UNet: segment anything 2 makes strong encoder for natural and medical image segmentation",
+          "doi": "https://doi.org/10.1007/s44267-025-00106-w",
+          "openalex_id": "https://openalex.org/W4402501200",
+          "published": "2026-01-13",
+          "citations": 351,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
           "title": "Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects",
           "doi": "https://doi.org/10.1002/widm.70111",
           "openalex_id": "https://openalex.org/W4390730779",
           "published": "2026-07-24",
-          "citations": 343,
+          "citations": 350,
           "methods": [
             "Preference Optimization",
             "Safety / Jailbreak",
@@ -608,20 +613,20 @@
           "benchmarks": []
         },
         {
-          "title": "SAM2-UNet: segment anything 2 makes strong encoder for natural and medical image segmentation",
-          "doi": "https://doi.org/10.1007/s44267-025-00106-w",
-          "openalex_id": "https://openalex.org/W4402501200",
-          "published": "2026-01-13",
-          "citations": 326,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
           "title": "A generalist medical language model for disease diagnosis assistance",
           "doi": "https://doi.org/10.1038/s41591-024-03416-6",
           "openalex_id": "https://openalex.org/W4406152280",
           "published": "2025-01-08",
-          "citations": 321,
+          "citations": 331,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "Generative Artificial Intelligence: Evolving Technology, Growing Societal Impact, and Opportunities for Information Systems Research",
+          "doi": "https://doi.org/10.1007/s10796-025-10581-7",
+          "openalex_id": "https://openalex.org/W4407931566",
+          "published": "2025-02-25",
+          "citations": 326,
           "methods": [],
           "benchmarks": []
         },
@@ -630,19 +635,21 @@
           "doi": "https://doi.org/10.1162/tacl.a.628",
           "openalex_id": "https://openalex.org/W4404261856",
           "published": "2026-04-01",
-          "citations": 302,
+          "citations": 321,
           "methods": [
             "Safety / Jailbreak"
           ],
           "benchmarks": []
         },
         {
-          "title": "Generative Artificial Intelligence: Evolving Technology, Growing Societal Impact, and Opportunities for Information Systems Research",
-          "doi": "https://doi.org/10.1007/s10796-025-10581-7",
-          "openalex_id": "https://openalex.org/W4407931566",
-          "published": "2025-02-25",
-          "citations": 296,
-          "methods": [],
+          "title": "MaskGCT: Zero-Shot Text-to-Speech with Masked Generative Codec Transformer",
+          "doi": "https://doi.org/10.48550/arxiv.2409.00750",
+          "openalex_id": "https://openalex.org/W4402954014",
+          "published": "2025-05-01",
+          "citations": 319,
+          "methods": [
+            "Preference Optimization"
+          ],
           "benchmarks": []
         },
         {
@@ -650,8 +657,31 @@
           "doi": "https://doi.org/10.1287/opre.2024.1233",
           "openalex_id": "https://openalex.org/W4410192806",
           "published": "2025-05-08",
-          "citations": 282,
+          "citations": 314,
           "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "WorldSimBench: Towards Video Generation Models as World Simulators",
+          "doi": "https://doi.org/10.48550/arxiv.2410.18072",
+          "openalex_id": "https://openalex.org/W4404308559",
+          "published": "2025-10-06",
+          "citations": 303,
+          "methods": [
+            "Video Generation"
+          ],
+          "benchmarks": []
+        },
+        {
+          "title": "Context as Memory: Scene-Consistent Interactive Long Video Generation with Memory Retrieval",
+          "doi": "https://doi.org/10.1145/3757377.3763833",
+          "openalex_id": "https://openalex.org/W4417125396",
+          "published": "2025-12-14",
+          "citations": 255,
+          "methods": [
+            "Memory / RAG",
+            "Video Generation"
+          ],
           "benchmarks": []
         },
         {
@@ -659,36 +689,7 @@
           "doi": "https://doi.org/10.1109/lwc.2025.3543889",
           "openalex_id": "https://openalex.org/W4407782736",
           "published": "2025-02-20",
-          "citations": 242,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "SIDA: Social Media Image Deepfake Detection, Localization and Explanation with Large Multimodal Model",
-          "doi": "https://doi.org/10.1109/cvpr52734.2025.02685",
-          "openalex_id": "https://openalex.org/W4413144523",
-          "published": "2025-06-10",
-          "citations": 220,
-          "methods": [
-            "VLM"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "Integrated Sensing and Communication for Low Altitude Economy: Opportunities and Challenges",
-          "doi": "https://doi.org/10.1109/mcom.001.2400685",
-          "openalex_id": "https://openalex.org/W4409234864",
-          "published": "2025-04-07",
-          "citations": 220,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "6D Movable Antenna Enhanced Wireless Network via Discrete Position and Rotation Optimization",
-          "doi": "https://doi.org/10.1109/jsac.2025.3531571",
-          "openalex_id": "https://openalex.org/W4406689889",
-          "published": "2025-01-21",
-          "citations": 215,
+          "citations": 252,
           "methods": [],
           "benchmarks": []
         }
@@ -696,14 +697,14 @@
     },
     "hku-cs": {
       "name": "HKU Computer Science (CS / CDS)",
-      "papers": 10,
-      "total_works_fetched": 11,
+      "papers": 9,
+      "total_works_fetched": 10,
       "top_methods": {
         "VLM": 3,
         "Deep Research": 2,
         "RLVR / GRPO": 1,
-        "Interpretability": 1,
         "Multi-Agent": 1,
+        "Interpretability": 1,
         "Video Generation": 1
       },
       "top_authors": {
@@ -719,7 +720,7 @@
         "Zichang Guo": 1
       },
       "years": {
-        "2025": 8,
+        "2025": 7,
         "2026": 2
       },
       "recent": [
@@ -728,7 +729,7 @@
           "doi": "https://doi.org/10.52202/085713-0315",
           "openalex_id": "https://openalex.org/W4405627213",
           "published": "2025-01-01",
-          "citations": 550,
+          "citations": 573,
           "methods": [],
           "benchmarks": []
         },
@@ -737,7 +738,7 @@
           "doi": "https://doi.org/10.1561/2400000052",
           "openalex_id": "https://openalex.org/W4413642769",
           "published": "2025-06-15",
-          "citations": 345,
+          "citations": 351,
           "methods": [
             "RLVR / GRPO"
           ],
@@ -748,7 +749,7 @@
           "doi": "https://doi.org/10.1109/tkde.2026.3680353",
           "openalex_id": "https://openalex.org/W4221150249",
           "published": "2026-04-02",
-          "citations": 332,
+          "citations": 344,
           "methods": [],
           "benchmarks": []
         },
@@ -757,7 +758,7 @@
           "doi": "https://doi.org/10.1007/s44267-025-00093-y",
           "openalex_id": "https://openalex.org/W4416729942",
           "published": "2025-11-26",
-          "citations": 263,
+          "citations": 281,
           "methods": [
             "VLM"
           ],
@@ -768,8 +769,20 @@
           "doi": "https://doi.org/10.1007/s11704-025-50472-3",
           "openalex_id": "https://openalex.org/W7134117706",
           "published": "2026-03-07",
-          "citations": 256,
+          "citations": 261,
           "methods": [
+            "Deep Research"
+          ],
+          "benchmarks": []
+        },
+        {
+          "title": "AI-Researcher: Autonomous Scientific Innovation",
+          "doi": "https://doi.org/10.52202/085713-0320",
+          "openalex_id": "https://openalex.org/W4414581606",
+          "published": "2025-01-01",
+          "citations": 259,
+          "methods": [
+            "Multi-Agent",
             "Deep Research"
           ],
           "benchmarks": []
@@ -779,33 +792,10 @@
           "doi": "https://doi.org/10.1145/3769082",
           "openalex_id": "https://openalex.org/W4414437166",
           "published": "2025-11-21",
-          "citations": 249,
+          "citations": 256,
           "methods": [
             "Interpretability",
             "VLM"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "AI-Researcher: Autonomous Scientific Innovation",
-          "doi": "https://doi.org/10.52202/085713-0320",
-          "openalex_id": "https://openalex.org/W4414581606",
-          "published": "2025-01-01",
-          "citations": 246,
-          "methods": [
-            "Multi-Agent",
-            "Deep Research"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "Generative AI Based Secure Wireless Sensing for ISAC Networks",
-          "doi": "https://doi.org/10.1109/tifs.2025.3570202",
-          "openalex_id": "https://openalex.org/W4410358938",
-          "published": "2025-01-01",
-          "citations": 220,
-          "methods": [
-            "Video Generation"
           ],
           "benchmarks": []
         },
@@ -814,44 +804,47 @@
           "doi": "https://doi.org/10.1109/cvpr52734.2025.00168",
           "openalex_id": "https://openalex.org/W4413147456",
           "published": "2025-06-10",
-          "citations": 215,
+          "citations": 224,
           "methods": [
             "VLM"
           ],
           "benchmarks": []
         },
         {
-          "title": "Deep Graph Anomaly Detection: A Survey and New Perspectives",
-          "doi": "https://doi.org/10.1109/tkde.2025.3581578",
-          "openalex_id": "https://openalex.org/W4411550850",
-          "published": "2025-06-23",
-          "citations": 213,
-          "methods": [],
+          "title": "Generative AI Based Secure Wireless Sensing for ISAC Networks",
+          "doi": "https://doi.org/10.1109/tifs.2025.3570202",
+          "openalex_id": "https://openalex.org/W4410358938",
+          "published": "2025-01-01",
+          "citations": 220,
+          "methods": [
+            "Video Generation"
+          ],
           "benchmarks": []
         }
       ]
     },
     "hku-ds": {
       "name": "HKU Data Science / Statistics",
-      "papers": 9,
-      "total_works_fetched": 15,
+      "papers": 10,
+      "total_works_fetched": 16,
       "top_methods": {
-        "Video Generation": 1
+        "Video Generation": 1,
+        "Deep Research": 1
       },
       "top_authors": {
         "Benyou Wang": 3,
         "Meng Lou": 3,
         "Yizhou Yu": 3,
-        "Limin Wang": 2,
         "Kunchang Li": 1,
         "Yinan He": 1,
         "Yi Wang": 1,
         "Yizhuo Li": 1,
         "Wenhai Wang": 1,
-        "Ping Luo": 1
+        "Ping Luo": 1,
+        "Yali Wang": 1
       },
       "years": {
-        "2025": 9
+        "2025": 10
       },
       "recent": [
         {
@@ -859,7 +852,7 @@
           "doi": "https://doi.org/10.1109/comst.2025.3527641",
           "openalex_id": "https://openalex.org/W4406207083",
           "published": "2025-01-09",
-          "citations": 509,
+          "citations": 520,
           "methods": [],
           "benchmarks": []
         },
@@ -868,7 +861,7 @@
           "doi": "https://doi.org/10.1287/opre.2024.1233",
           "openalex_id": "https://openalex.org/W4410192806",
           "published": "2025-05-08",
-          "citations": 296,
+          "citations": 314,
           "methods": [],
           "benchmarks": []
         },
@@ -877,7 +870,7 @@
           "doi": "https://doi.org/10.1001/jamanetworkopen.2024.53131",
           "openalex_id": "https://openalex.org/W4407010033",
           "published": "2025-01-31",
-          "citations": 239,
+          "citations": 250,
           "methods": [],
           "benchmarks": []
         },
@@ -897,7 +890,7 @@
           "doi": "https://doi.org/10.1109/tkde.2025.3581578",
           "openalex_id": "https://openalex.org/W4411550850",
           "published": "2025-06-23",
-          "citations": 213,
+          "citations": 218,
           "methods": [],
           "benchmarks": []
         },
@@ -906,7 +899,7 @@
           "doi": "https://doi.org/10.1109/tnnls.2025.3550979",
           "openalex_id": "https://openalex.org/W4409134989",
           "published": "2025-04-03",
-          "citations": 208,
+          "citations": 211,
           "methods": [],
           "benchmarks": [
             "ImageNet"
@@ -917,7 +910,7 @@
           "doi": "https://doi.org/10.1109/cvpr52734.2025.00021",
           "openalex_id": "https://openalex.org/W4413146210",
           "published": "2025-06-10",
-          "citations": 198,
+          "citations": 210,
           "methods": [],
           "benchmarks": []
         },
@@ -926,8 +919,19 @@
           "doi": "https://doi.org/10.1016/j.neunet.2025.107901",
           "openalex_id": "https://openalex.org/W4412602922",
           "published": "2025-07-23",
-          "citations": 155,
+          "citations": 163,
           "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "Navigating the Future: Establishing a Framework for Educators' Pedagogic Artificial Intelligence Competence",
+          "doi": "https://doi.org/10.1111/ejed.70117",
+          "openalex_id": "https://openalex.org/W4410480904",
+          "published": "2025-05-19",
+          "citations": 157,
+          "methods": [
+            "Deep Research"
+          ],
           "benchmarks": []
         },
         {
@@ -935,7 +939,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3627546",
           "openalex_id": "https://openalex.org/W4415743520",
           "published": "2025-10-31",
-          "citations": 148,
+          "citations": 154,
           "methods": [],
           "benchmarks": []
         }
@@ -944,34 +948,34 @@
     "cuhk": {
       "name": "The Chinese University of Hong Kong (CUHK)",
       "papers": 23,
-      "total_works_fetched": 32,
+      "total_works_fetched": 31,
       "top_methods": {
-        "RLVR / GRPO": 8,
-        "VLM": 7,
+        "RLVR / GRPO": 9,
         "Preference Optimization": 7,
+        "VLM": 6,
         "Video Generation": 5,
         "Test-time Scaling": 4,
         "Chain-of-Thought": 4,
         "Deep Research": 2,
-        "Distillation": 2,
-        "Long Context": 1,
-        "Interpretability": 1
+        "Multi-Agent": 2,
+        "Tool Use": 2,
+        "Distillation": 2
       },
       "top_authors": {
         "Wanli Ouyang": 3,
-        "Masatoshi Kudo": 3,
-        "Stephen Lam Chan": 3,
-        "Erfei Cui": 2,
         "Yinan He": 2,
-        "Lewei Lu": 2,
         "Dahua Lin": 2,
-        "Jifeng Dai": 2,
-        "Wenhai Wang": 2,
-        "Steven James": 2
+        "Steven James": 2,
+        "Ronald C.W.": 2,
+        "Dianna J. Magliano": 2,
+        "Jie Liu": 2,
+        "Gongye Liu": 2,
+        "Jiajun Liang": 2,
+        "Yangguang Li": 2
       },
       "years": {
-        "2025": 20,
-        "2026": 3
+        "2025": 19,
+        "2026": 4
       },
       "recent": [
         {
@@ -979,7 +983,7 @@
           "doi": "https://doi.org/10.1145/3744746",
           "openalex_id": "https://openalex.org/W4411403346",
           "published": "2025-08-18",
-          "citations": 3345,
+          "citations": 3461,
           "methods": [
             "Long Context",
             "Deep Research",
@@ -992,7 +996,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2504.10479",
           "openalex_id": "https://openalex.org/W4416053382",
           "published": "2025-04-14",
-          "citations": 2518,
+          "citations": 2759,
           "methods": [
             "Test-time Scaling",
             "Preference Optimization",
@@ -1003,23 +1007,11 @@
           ]
         },
         {
-          "title": "U-KAN Makes Strong Backbone for Medical Image Segmentation and Generation",
-          "doi": "https://doi.org/10.1609/aaai.v39i5.32491",
-          "openalex_id": "https://openalex.org/W4409367393",
-          "published": "2025-04-11",
-          "citations": 835,
-          "methods": [
-            "Interpretability",
-            "Video Generation"
-          ],
-          "benchmarks": []
-        },
-        {
           "title": "Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models",
           "doi": "https://doi.org/10.48550/arxiv.2503.06749",
           "openalex_id": "https://openalex.org/W4414565054",
           "published": "2026-04-20",
-          "citations": 814,
+          "citations": 935,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought",
@@ -1035,10 +1027,22 @@
           "doi": "https://doi.org/10.52202/085713-1362",
           "openalex_id": "https://openalex.org/W4416070669",
           "published": "2025-01-01",
-          "citations": 800,
+          "citations": 919,
           "methods": [
             "RLVR / GRPO",
             "Preference Optimization"
+          ],
+          "benchmarks": []
+        },
+        {
+          "title": "U-KAN Makes Strong Backbone for Medical Image Segmentation and Generation",
+          "doi": "https://doi.org/10.1609/aaai.v39i5.32491",
+          "openalex_id": "https://openalex.org/W4409367393",
+          "published": "2025-04-11",
+          "citations": 875,
+          "methods": [
+            "Interpretability",
+            "Video Generation"
           ],
           "benchmarks": []
         },
@@ -1047,7 +1051,7 @@
           "doi": "https://doi.org/10.52202/085713-3850",
           "openalex_id": "https://openalex.org/W4414898977",
           "published": "2025-01-01",
-          "citations": 729,
+          "citations": 827,
           "methods": [
             "RLVR / GRPO",
             "Chain-of-Thought"
@@ -1057,11 +1061,11 @@
           ]
         },
         {
-          "title": "ViewCrafter: Taming Video Diffusion Models for High-fidelity Novel View Synthesis",
+          "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
           "doi": "https://doi.org/10.1109/tpami.2025.3613256",
           "openalex_id": "https://openalex.org/W4414432428",
           "published": "2025-09-23",
-          "citations": 543,
+          "citations": 587,
           "methods": [
             "Video Generation"
           ],
@@ -1072,7 +1076,7 @@
           "doi": "https://doi.org/10.1371/journal.pone.0315011",
           "openalex_id": "https://openalex.org/W4407172847",
           "published": "2025-02-05",
-          "citations": 531,
+          "citations": 569,
           "methods": [],
           "benchmarks": []
         },
@@ -1081,7 +1085,7 @@
           "doi": "https://doi.org/10.1109/tpami.2025.3637265",
           "openalex_id": "https://openalex.org/W4416707474",
           "published": "2025-11-26",
-          "citations": 525,
+          "citations": 564,
           "methods": [
             "MoE",
             "VLM"
@@ -1093,31 +1097,30 @@
           "doi": "https://doi.org/10.1109/tnnls.2025.3650584",
           "openalex_id": "https://openalex.org/W4398796510",
           "published": "2026-04-28",
-          "citations": 486,
+          "citations": 528,
           "methods": [
             "VLM"
           ],
           "benchmarks": []
         },
         {
-          "title": "Octree-GS: Towards Consistent Real-time Rendering with LOD-Structured 3D Gaussians",
+          "title": "Octree-GS: Towards Consistent Real-Time Rendering With LOD-Structured 3D Gaussians",
           "doi": "https://doi.org/10.1109/tpami.2025.3568201",
           "openalex_id": "https://openalex.org/W4410204460",
           "published": "2025-05-08",
-          "citations": 416,
+          "citations": 449,
           "methods": [],
           "benchmarks": []
         },
         {
-          "title": "VBench-2.0: Advancing Video Generation Benchmark Suite for Intrinsic Faithfulness",
-          "doi": "https://doi.org/10.48550/arxiv.2503.21755",
-          "openalex_id": "https://openalex.org/W4415237773",
-          "published": "2025-03-27",
-          "citations": 382,
+          "title": "ToolACE: Winning the Points of LLM Function Calling",
+          "doi": "https://doi.org/10.48550/arxiv.2409.00920",
+          "openalex_id": "https://openalex.org/W4402954204",
+          "published": "2025-05-01",
+          "citations": 439,
           "methods": [
-            "Preference Optimization",
-            "World Model",
-            "Video Generation"
+            "Multi-Agent",
+            "Tool Use"
           ],
           "benchmarks": []
         }
@@ -1126,10 +1129,11 @@
     "hkuds": {
       "name": "HKU Data Intelligence Lab (HKUDS, Prof. Chao Huang's group)",
       "type": "github-org",
-      "total_repos": 93,
-      "active_repos": 55,
-      "total_stars": 428795,
+      "total_repos": 94,
+      "active_repos": 56,
+      "total_stars": 436644,
       "languages": [
+        "JavaScript",
         "Jupyter Notebook",
         "Python",
         "Roff",
@@ -1138,11 +1142,11 @@
       ],
       "by_pillar": {
         "Graph / RecSys (pre-LLM line)": 48,
-        "Agentic AI / Deep Research Systems": 29,
+        "Agentic AI / Deep Research Systems": 30,
         "Other / Uncategorized": 9,
         "Quant × AI": 2,
-        "Multimodal / World Models": 2,
         "Efficient Training & Inference": 2,
+        "Multimodal / World Models": 2,
         "LLM Reasoning / Test-time Compute": 1
       },
       "by_venue_year": {
@@ -1154,91 +1158,91 @@
       "top_repos": [
         {
           "name": "CLI-Anything",
-          "stars": 68548,
+          "stars": 71629,
           "pushed": "2026-11-20",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
         },
         {
           "name": "DeepTutor",
-          "stars": 64456,
-          "pushed": "2026-11-30",
+          "stars": 66099,
+          "pushed": "2026-12-06",
           "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/."
         },
         {
           "name": "nanobot",
-          "stars": 50459,
-          "pushed": "2026-11-30",
+          "stars": 50606,
+          "pushed": "2026-12-07",
           "description": "Your lightweight open-source personal agent."
         },
         {
           "name": "LightRAG",
-          "stars": 40957,
-          "pushed": "2026-11-30",
+          "stars": 41062,
+          "pushed": "2026-12-07",
           "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation"
         },
         {
           "name": "Vibe-Trading",
-          "stars": 39353,
-          "pushed": "2026-11-30",
+          "stars": 39774,
+          "pushed": "2026-12-07",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\""
         },
         {
           "name": "RAG-Anything",
-          "stars": 25022,
-          "pushed": "2026-11-23",
+          "stars": 25528,
+          "pushed": "2026-12-03",
           "description": "\"RAG-Anything: All-in-One RAG Framework\""
         },
         {
           "name": "AI-Trader",
-          "stars": 23431,
+          "stars": 23506,
           "pushed": "2026-06-11",
           "description": "\"AI-Trader: 100% Fully-Automated Agent-Native Trading\"  "
         },
         {
           "name": "DeepCode",
-          "stars": 16882,
-          "pushed": "2026-11-29",
+          "stars": 16895,
+          "pushed": "2026-12-05",
           "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestrati"
         },
         {
           "name": "OpenHarness",
-          "stars": 16258,
+          "stars": 16289,
           "pushed": "2026-11-23",
           "description": "\"OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!\""
         },
         {
           "name": "ViMax",
-          "stars": 13067,
-          "pushed": "2026-11-27",
+          "stars": 13170,
+          "pushed": "2026-12-06",
           "description": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator Al"
         },
         {
           "name": "AutoAgent",
-          "stars": 9841,
+          "stars": 9840,
           "pushed": "2025-10-16",
           "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\""
         },
         {
           "name": "ClawWork",
-          "stars": 8574,
+          "stars": 8562,
           "pushed": "2026-03-03",
           "description": "\"ClawWork: OpenClaw as Your AI Coworker - 💰 $15K earned in 11 Hours\""
         },
         {
           "name": "AgentPilot",
-          "stars": 8145,
+          "stars": 8147,
           "pushed": "2026-11-12",
           "description": "AgentPilot: Make Your Agents Move Better and Faster"
         },
         {
           "name": "AI-Researcher",
-          "stars": 5917,
+          "stars": 5933,
           "pushed": "2026-11-23",
           "description": "[NeurIPS2025] \"AI-Researcher: Autonomous Scientific Innovation\" -- A production-ready vers"
         },
         {
           "name": "ClawTeam",
-          "stars": 5554,
+          "stars": 5556,
           "pushed": "2026-05-09",
           "description": "\"ClawTeam: Agent Swarm Intelligence\" (One Command → Full Automation)"
         }
@@ -1263,12 +1267,12 @@
         "Ben Zhong Tang": 3,
         "Zhao Yang": 2,
         "Yanqing Xu": 2,
-        "Jie Xu": 2,
-        "Dusit Tao Niyato": 2,
         "Yongxin Guo": 2,
         "Jingyu Liu": 2,
         "Xiaoying Tang": 2,
-        "Qingbin Liu": 2
+        "Qingbin Liu": 2,
+        "Xi Chen": 2,
+        "Jie Xu": 2
       },
       "years": {
         "2025": 22,
@@ -1280,7 +1284,7 @@
           "doi": "https://doi.org/10.1007/s44267-025-00106-w",
           "openalex_id": "https://openalex.org/W4402501200",
           "published": "2026-01-13",
-          "citations": 334,
+          "citations": 351,
           "methods": [],
           "benchmarks": []
         },
@@ -1289,7 +1293,7 @@
           "doi": "https://doi.org/10.1038/s41591-024-03416-6",
           "openalex_id": "https://openalex.org/W4406152280",
           "published": "2025-01-08",
-          "citations": 325,
+          "citations": 331,
           "methods": [],
           "benchmarks": []
         },
@@ -1298,7 +1302,7 @@
           "doi": "https://doi.org/10.1287/opre.2024.1233",
           "openalex_id": "https://openalex.org/W4410192806",
           "published": "2025-05-08",
-          "citations": 296,
+          "citations": 314,
           "methods": [],
           "benchmarks": []
         },
@@ -1307,7 +1311,7 @@
           "doi": "https://doi.org/10.1109/lwc.2025.3543889",
           "openalex_id": "https://openalex.org/W4407782736",
           "published": "2025-02-20",
-          "citations": 245,
+          "citations": 252,
           "methods": [],
           "benchmarks": []
         },
@@ -1325,54 +1329,7 @@
           "doi": "https://doi.org/10.1109/taslpro.2025.3566210",
           "openalex_id": "https://openalex.org/W4410087476",
           "published": "2025-01-01",
-          "citations": 178,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "Networked ISAC for Low-Altitude Economy: Coordinated Transmit Beamforming and UAV Trajectory Design",
-          "doi": "https://doi.org/10.1109/tcomm.2025.3541027",
-          "openalex_id": "https://openalex.org/W4407390651",
-          "published": "2025-02-11",
-          "citations": 167,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "A Unified Framework With Multimodal Fine-Tuning for Remote Sensing Semantic Segmentation",
-          "doi": "https://doi.org/10.1109/tgrs.2025.3585238",
-          "openalex_id": "https://openalex.org/W4411948851",
-          "published": "2025-01-01",
-          "citations": 166,
-          "methods": [
-            "VLM"
-          ],
-          "benchmarks": []
-        },
-        {
-          "title": "LLM Fine-Tuning: Concepts, Opportunities, and Challenges",
-          "doi": "https://doi.org/10.3390/bdcc9040087",
-          "openalex_id": "https://openalex.org/W4409098775",
-          "published": "2025-04-02",
-          "citations": 165,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "TeleQnA: A Benchmark Dataset to Assess Large Language Models Telecommunications Knowledge",
-          "doi": "https://doi.org/10.1109/mnet.2025.3576035",
-          "openalex_id": "https://openalex.org/W4410949934",
-          "published": "2025-06-02",
-          "citations": 163,
-          "methods": [],
-          "benchmarks": []
-        },
-        {
-          "title": "A Survey on Speech Large Language Models for Understanding",
-          "doi": "https://doi.org/10.1109/jstsp.2025.3640535",
-          "openalex_id": "https://openalex.org/W4417002762",
-          "published": "2025-12-04",
-          "citations": 160,
+          "citations": 180,
           "methods": [],
           "benchmarks": []
         },
@@ -1381,7 +1338,54 @@
           "doi": "https://doi.org/10.1609/aaai.v39i3.32341",
           "openalex_id": "https://openalex.org/W4409369885",
           "published": "2025-04-11",
-          "citations": 160,
+          "citations": 171,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "A Unified Framework With Multimodal Fine-Tuning for Remote Sensing Semantic Segmentation",
+          "doi": "https://doi.org/10.1109/tgrs.2025.3585238",
+          "openalex_id": "https://openalex.org/W4411948851",
+          "published": "2025-01-01",
+          "citations": 171,
+          "methods": [
+            "VLM"
+          ],
+          "benchmarks": []
+        },
+        {
+          "title": "Networked ISAC for Low-Altitude Economy: Coordinated Transmit Beamforming and UAV Trajectory Design",
+          "doi": "https://doi.org/10.1109/tcomm.2025.3541027",
+          "openalex_id": "https://openalex.org/W4407390651",
+          "published": "2025-02-11",
+          "citations": 170,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "LLM Fine-Tuning: Concepts, Opportunities, and Challenges",
+          "doi": "https://doi.org/10.3390/bdcc9040087",
+          "openalex_id": "https://openalex.org/W4409098775",
+          "published": "2025-04-02",
+          "citations": 168,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "TeleQnA: A Benchmark Dataset to Assess Large Language Models Telecommunications Knowledge",
+          "doi": "https://doi.org/10.1109/mnet.2025.3576035",
+          "openalex_id": "https://openalex.org/W4410949934",
+          "published": "2025-06-02",
+          "citations": 166,
+          "methods": [],
+          "benchmarks": []
+        },
+        {
+          "title": "DialogueLLM: Context and emotion knowledge-tuned large language models for emotion recognition in conversations",
+          "doi": "https://doi.org/10.1016/j.neunet.2025.107901",
+          "openalex_id": "https://openalex.org/W4412602922",
+          "published": "2025-07-23",
+          "citations": 163,
           "methods": [],
           "benchmarks": []
         }
@@ -1416,7 +1420,7 @@
           "doi": "https://doi.org/10.48550/arxiv.2408.16673",
           "openalex_id": "https://openalex.org/W4402712297",
           "published": "2025-05-01",
-          "citations": 126,
+          "citations": 129,
           "methods": [
             "Test-time Scaling",
             "Preference Optimization"
@@ -1428,7 +1432,7 @@
           "doi": "https://doi.org/10.1186/s13024-025-00834-z",
           "openalex_id": "https://openalex.org/W4409525232",
           "published": "2025-04-17",
-          "citations": 100,
+          "citations": 101,
           "methods": [],
           "benchmarks": []
         }

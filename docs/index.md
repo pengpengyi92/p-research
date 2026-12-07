@@ -3,25 +3,25 @@
 A self-updating, continuously running frontier-AI research intelligence.
 Weekly arXiv sweeps · living paper database · growing systematic survey.
 
-**1517 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-11-30
+**1599 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-12-07
 
 ## Latest papers
 
-- **MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses** ([2611.37957v1](https://arxiv.org/abs/2611.37957v1)) — LLM Reasoning / Test-time Compute
-- **Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments** ([2611.37955v1](https://arxiv.org/abs/2611.37955v1)) — Agentic AI / Deep Research Systems
-- **Native Position Reindexing for Sparse Attention** ([2611.37952v1](https://arxiv.org/abs/2611.37952v1)) — LLM Reasoning / Test-time Compute
-- **CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation** ([2611.37948v1](https://arxiv.org/abs/2611.37948v1)) — Multimodal / World Models
-- **Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding** ([2611.37943v1](https://arxiv.org/abs/2611.37943v1)) — Multimodal / World Models
-- **PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090** ([2611.37942v1](https://arxiv.org/abs/2611.37942v1)) — LLM Reasoning / Test-time Compute
-- **COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields** ([2611.37941v1](https://arxiv.org/abs/2611.37941v1)) — LLM Reasoning / Test-time Compute
-- **Bench the Weights: Can AI Agents Debug Neural Networks?** ([2611.37936v1](https://arxiv.org/abs/2611.37936v1)) — Agentic AI / Deep Research Systems
+- **Re-Aim: Correcting Trajectory Drift in Frozen Video World Models** ([2612.07976v1](https://arxiv.org/abs/2612.07976v1)) — Multimodal / World Models
+- **To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation** ([2612.07968v1](https://arxiv.org/abs/2612.07968v1)) — Multimodal / World Models
+- **A Simple World Action Model** ([2612.07966v1](https://arxiv.org/abs/2612.07966v1)) — Multimodal / World Models
+- **Manifold-Weighted Neural Networks** ([2612.07950v1](https://arxiv.org/abs/2612.07950v1)) — LLM Reasoning / Test-time Compute
+- **Denoising Predictive Coding: End-to-End Generative World Models** ([2612.07941v1](https://arxiv.org/abs/2612.07941v1)) — Multimodal / World Models
+- **The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation** ([2612.07937v1](https://arxiv.org/abs/2612.07937v1)) — Agentic AI / Deep Research Systems
+- **An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision** ([2612.07933v1](https://arxiv.org/abs/2612.07933v1)) — Multimodal / World Models
+- **BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment** ([2612.07929v1](https://arxiv.org/abs/2612.07929v1)) — RL / Alignment / Safety
 
 ## Weekly digests
 
+- [Frontier AI Weekly 2026-W50](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W50.md)
 - [Frontier AI Weekly 2026-W49](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W49.md)
 - [Frontier AI Weekly 2026-W48](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W48.md)
 - [Frontier AI Weekly 2026-W47](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W47.md)
-- [Frontier AI Weekly 2026-W46](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W46.md)
 
 ## Publications
 

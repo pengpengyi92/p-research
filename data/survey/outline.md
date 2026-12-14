@@ -1,7 +1,7 @@
 # Frontier AI — Living Survey Outline
 
 > Working title: *The Compute-Allocation Frontier: A Living, Reproducible Survey of LLM Reasoning and Test-Time Compute*
-> Status: evidence-accumulating (v0.4). 1599 papers in corpus, 92 full-text verified.
+> Status: evidence-accumulating (v0.4). 1682 papers in corpus, 92 full-text verified.
 
 ## Section progress
 
@@ -38,12 +38,12 @@
 
 ## 5. Cross-Pillar Convergence under a Compute-Allocation Lens
 
-- [ ] LLM Reasoning / Test-time Compute — 287 papers
-- [ ] Agentic AI / Deep Research Systems — 290 papers
-- [ ] Efficient Training & Inference — 269 papers
-- [ ] RL / Alignment / Safety — 237 papers
-- [ ] Multimodal / World Models — 240 papers
-- [ ] Quant × AI — 276 papers
+- [ ] LLM Reasoning / Test-time Compute — 302 papers
+- [ ] Agentic AI / Deep Research Systems — 306 papers
+- [ ] Efficient Training & Inference — 283 papers
+- [ ] RL / Alignment / Safety — 249 papers
+- [ ] Multimodal / World Models — 253 papers
+- [ ] Quant × AI — 289 papers
 
 ## 6. Empirical Trends from the Living Corpus
 - [ ] Method migration, benchmark saturation, convergence clusters

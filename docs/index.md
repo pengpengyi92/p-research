@@ -3,25 +3,25 @@
 A self-updating, continuously running frontier-AI research intelligence.
 Weekly arXiv sweeps · living paper database · growing systematic survey.
 
-**1599 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-12-07
+**1682 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-12-14
 
 ## Latest papers
 
-- **Re-Aim: Correcting Trajectory Drift in Frozen Video World Models** ([2612.07976v1](https://arxiv.org/abs/2612.07976v1)) — Multimodal / World Models
-- **To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation** ([2612.07968v1](https://arxiv.org/abs/2612.07968v1)) — Multimodal / World Models
-- **A Simple World Action Model** ([2612.07966v1](https://arxiv.org/abs/2612.07966v1)) — Multimodal / World Models
-- **Manifold-Weighted Neural Networks** ([2612.07950v1](https://arxiv.org/abs/2612.07950v1)) — LLM Reasoning / Test-time Compute
-- **Denoising Predictive Coding: End-to-End Generative World Models** ([2612.07941v1](https://arxiv.org/abs/2612.07941v1)) — Multimodal / World Models
-- **The Representation-Performance Gap: Evaluating Adaptive Internal Representations in Dynamic Multi-Agent Task Allocation** ([2612.07937v1](https://arxiv.org/abs/2612.07937v1)) — Agentic AI / Deep Research Systems
-- **An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision** ([2612.07933v1](https://arxiv.org/abs/2612.07933v1)) — Multimodal / World Models
-- **BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment** ([2612.07929v1](https://arxiv.org/abs/2612.07929v1)) — RL / Alignment / Safety
+- **ArcheOne-3D: Grounding Any 3D Object in the Wild** ([2612.19038v1](https://arxiv.org/abs/2612.19038v1)) — Multimodal / World Models
+- **SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images** ([2612.19037v1](https://arxiv.org/abs/2612.19037v1)) — LLM Reasoning / Test-time Compute
+- **PLAMI: Efficient Robot Agents for Long-Horizon Manipulation** ([2612.19034v1](https://arxiv.org/abs/2612.19034v1)) — LLM Reasoning / Test-time Compute
+- **Beyond Compliance: Norm Internalisation in Multi-Agent Systems** ([2612.19031v1](https://arxiv.org/abs/2612.19031v1)) — Agentic AI / Deep Research Systems
+- **True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models** ([2612.19027v1](https://arxiv.org/abs/2612.19027v1)) — RL / Alignment / Safety
+- **A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies** ([2612.19026v1](https://arxiv.org/abs/2612.19026v1)) — Agentic AI / Deep Research Systems
+- **PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics** ([2612.19022v1](https://arxiv.org/abs/2612.19022v1)) — Agentic AI / Deep Research Systems
+- **HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering** ([2612.19018v1](https://arxiv.org/abs/2612.19018v1)) — LLM Reasoning / Test-time Compute
 
 ## Weekly digests
 
+- [Frontier AI Weekly 2026-W51](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W51.md)
 - [Frontier AI Weekly 2026-W50](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W50.md)
 - [Frontier AI Weekly 2026-W49](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W49.md)
 - [Frontier AI Weekly 2026-W48](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W48.md)
-- [Frontier AI Weekly 2026-W47](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W47.md)
 
 ## Publications
 

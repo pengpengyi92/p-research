@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-15T22:34:05+08:00",
+  "timezone": "Asia/Shanghai",
+  "scope": "Purposive selection of 10 foundational papers from 2022–2024; no claim of systematic coverage or newest work.",
+  "source_evidence": "PRIMARY_ABSTRACT_CHECKED",
+  "full_text_review": "PENDING",
+  "independent_reproduction": "NOT_RUN",
+  "performance_claims": "UNMEASURED",
+  "rights": "Bibliographic metadata, hyperlinks and original paraphrased synthesis only. No paper PDFs, figures, abstracts or third-party code mirrored. Original sources retain their own rights.",
+  "reviews": [
+    {
+      "id": "LR001",
+      "file": "LR001-llm-serving-and-kv-cache.md"
+    },
+    {
+      "id": "LR002",
+      "file": "LR002-agentic-reliability-and-evaluation.md"
+    }
+  ],
+  "papers": [
+    {
+      "id": "LR001-01",
+      "review_id": "LR001",
+      "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+      "authors_short": "Yu et al.",
+      "first_public_year": 2022,
+      "source_venue_or_identifier": "OSDI 2022",
+      "primary_url": "https://www.usenix.org/conference/osdi22/presentation/yu",
+      "contribution": "Iteration-level scheduling and selective batching.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR001-02",
+      "review_id": "LR001",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "authors_short": "Kwon et al.",
+      "first_public_year": 2023,
+      "source_venue_or_identifier": "arXiv:2309.06180",
+      "primary_url": "https://arxiv.org/abs/2309.06180",
+      "contribution": "Paged allocation and sharing of KV cache.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR001-03",
+      "review_id": "LR001",
+      "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+      "authors_short": "Zheng et al.",
+      "first_public_year": 2023,
+      "source_venue_or_identifier": "NeurIPS 2024; arXiv:2312.07104",
+      "primary_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html",
+      "contribution": "Structured programs and prefix KV reuse using RadixAttention.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR001-04",
+      "review_id": "LR001",
+      "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+      "authors_short": "Agrawal et al.",
+      "first_public_year": 2024,
+      "source_venue_or_identifier": "arXiv:2403.02310",
+      "primary_url": "https://arxiv.org/abs/2403.02310",
+      "contribution": "Chunked prefill and scheduling to reduce interruptions of decoding.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR001-05",
+      "review_id": "LR001",
+      "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+      "authors_short": "Zhong et al.",
+      "first_public_year": 2024,
+      "source_venue_or_identifier": "OSDI 2024",
+      "primary_url": "https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin",
+      "contribution": "Separate prefill and decode resources; optimize SLO-constrained serving.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR002-01",
+      "review_id": "LR002",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "authors_short": "Yao et al.",
+      "first_public_year": 2022,
+      "source_venue_or_identifier": "ICLR 2023; arXiv:2210.03629",
+      "primary_url": "https://arxiv.org/abs/2210.03629",
+      "contribution": "Interleaving reasoning and acting using environmental feedback.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR002-02",
+      "review_id": "LR002",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "authors_short": "Shinn et al.",
+      "first_public_year": 2023,
+      "source_venue_or_identifier": "arXiv:2303.11366",
+      "primary_url": "https://arxiv.org/abs/2303.11366",
+      "contribution": "Feedback expressed as language and retained in episodic memory.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR002-03",
+      "review_id": "LR002",
+      "title": "AgentBench: Evaluating LLMs as Agents",
+      "authors_short": "Liu et al.",
+      "first_public_year": 2023,
+      "source_venue_or_identifier": "arXiv:2308.03688",
+      "primary_url": "https://arxiv.org/abs/2308.03688",
+      "contribution": "Evaluate models in multiple interactive environments.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR002-04",
+      "review_id": "LR002",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "authors_short": "Jimenez et al.",
+      "first_public_year": 2023,
+      "source_venue_or_identifier": "arXiv:2310.06770",
+      "primary_url": "https://arxiv.org/abs/2310.06770",
+      "contribution": "Repository issue resolution as executable evaluation.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    },
+    {
+      "id": "LR002-05",
+      "review_id": "LR002",
+      "title": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+      "authors_short": "Debenedetti et al.",
+      "first_public_year": 2024,
+      "source_venue_or_identifier": "arXiv:2406.13352",
+      "primary_url": "https://arxiv.org/abs/2406.13352",
+      "contribution": "Tool-using agents evaluated on task utility and injection robustness.",
+      "evidence": "PRIMARY_ABSTRACT_CHECKED",
+      "full_text_review": "PENDING",
+      "independent_reproduction": "NOT_RUN"
+    }
+  ]
+}

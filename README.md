@@ -16,6 +16,20 @@ A public **AI-first research commons** for agents, RAG, memory, models, multimod
 
 [**Full technical research note**](docs/research/2026-11-13-hkuds-agentpilot-9b-policy-learning.md) — Qwen3.5-9B strategy proposer, UCB/Textual policy learning, held-out C benchmark reconciliation, VRAM/token economics, and a read-only local-first PFICC automation research proposal. Independent experiments NOT_RUN; private interactions excluded.
 
+## Literature Review
+
+A curated, evidence-graded reading series connecting related work to falsifiable
+research questions and reproduction plans. Start with
+[**Literature Review**](paper/literature-review/README.md):
+
+- [LR001 — LLM serving, KV-cache management and scheduling](paper/literature-review/LR001-llm-serving-and-kv-cache.md)
+- [LR002 — Agentic systems, reliability and evaluation](paper/literature-review/LR002-agentic-reliability-and-evaluation.md)
+- [Source register](paper/literature-review/sources.json) · [Review template](paper/literature-review/REVIEW_TEMPLATE.md)
+
+First edition: 10 foundational primary-source abstracts, 2022–2024. Curated
+scoping reviews, not exhaustive or full-text verified; proposed experiments
+NOT_RUN / gains UNMEASURED. Newer work and full-text checks are next.
+
 ## Explore the research
 
 [CV / DL / RL · 43个研究问题入口](repo/cv-dl-rl/README.md) — 表征、时序记忆、训练预算和策略
@@ -50,7 +64,7 @@ that keeps growing.
 
 **Treat papers as data, research as quant, and the academic frontier as a market.**
 
-- **Evergreen**: the corpus grows weekly; every survey claim traces back to a corpus record and never rots
+- **Evergreen**: the corpus is designed to grow weekly; survey claims require traceable evidence and periodic re-audit
 - **Zero dependencies**: pure Python standard library, `python -m presearch.cli` just runs
 - **Open**: MIT code + CC BY 4.0 data, auto-updated by GitHub Actions every week
 
@@ -212,7 +226,7 @@ In one line: **we are both consumers and producers of data.**
 - [x] Full-text verification (`presearch verify`) — ar5iv + arXiv native HTML
 - [x] Citation tracking (`presearch citations`) — keyless OpenAlex source (S2 optional)
 - [x] Method-overlap novelty scoring (`presearch novelty`)
-- [x] Automated citation audit (`presearch audit`) — 0 FAIL on the current draft
+- [x] Automated citation audit (`presearch audit`) — [2026-12-14 audit](data/survey/audit-report.md) records 2 FAIL / 2 WARN; resolve drift and external citations before submission
 - [x] Checksummed snapshots (`presearch snapshot`) — Zenodo-ready archives
 - [x] Survey draft v1 (7 sections) + compiled PDF (`data/survey/draft.pdf`)
 - [x] RSS feed of weekly digests (`data/weekly/feed.xml`)

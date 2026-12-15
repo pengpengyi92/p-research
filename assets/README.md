@@ -1,6 +1,27 @@
-# P-Research cover art
+# P-Research artwork and screenshots
 
-[`p-research-book-nap.webp`](p-research-book-nap.webp) is the 2:1 README cover,
+## Research IDE
+
+2026-12-15T23:21:39+08:00 · Pengyi Peng · [README](../README.md)
+
+These are direct captures of the public P-Research IDE at revision `041c675`.
+Open each source in a fresh Chrome context in dark mode, wait for the data
+and fonts to load and capture the viewport at scroll position zero. No saved
+notes, accounts, browser chrome, generated mockups or third-party PDF pages.
+
+| WebP | Live source | Capture |
+| --- | --- | --- |
+| [Overview](screenshots/research-ide-overview.webp) | [All papers](https://pengpengyi92.github.io/p-research/ide/#all) | 1600 × 1000 |
+| [Reader](screenshots/research-ide-paper-reader.webp) | [PR-PAPER-000002](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000002) | 1920 × 1200 at 5/6 scale to include the related review |
+| [Review](screenshots/research-ide-literature-review.webp) | [LR001](https://pengpengyi92.github.io/p-research/ide/#review/LR001) | 1600 × 1000 |
+
+Output: 1600 × 1000, Chrome WebP quality 94 via Playwright. Library counts
+reflect the capture date. The UI is from this MIT-licensed project; referenced
+publications retain their original rights.
+
+## Xiao G
+
+[`p-research-book-nap.webp`](p-research-book-nap.webp) is the original 2:1 cover, now displayed at 280 px in Community,
 made with the built-in image generator and converted to WebP without cropping
 or resizing. The public
 [P-Curve cover](https://github.com/pengpengyi92/p-curve/blob/026053d27b9b613185a15989208307f69d4bcc33/assets/p-curve-ficc-lab.webp)

@@ -24,6 +24,8 @@ jobs:
           python -m presearch.cli snapshot
           python -m presearch.cli rss
           python -m presearch.cli groups || echo "[groups] rate-limited this week; cached data kept"
+      - name: Refresh permanent IDs and public IDE index
+        run: python -m presearch.cli library build
       - name: Commit and push research updates
         run: |
           git config user.name "presearch-bot"

@@ -1,3 +1,10 @@
+## P-Research IDE · 2026-12-15
+
+- [x] P0: Resolve all ten LR sources to permanent IDs, keep the 1,682 discovery records accessible, verify card → paper → review navigation and local-only notes.
+- [ ] P1: Check the first scheduled refresh against the existing aliases. Confirm the new IDs append without changing any published reference.
+- [ ] P1: Verify ten full texts with section locators before upgrading review evidence. Keep all reproduction labels NOT_RUN until a documented run exists.
+- [ ] P2: Check keyboard-only and assistive technology use on physical devices. Capture performance on slower mobile connections.
+
 ## P1 - AutoSwarm AI catalog, 2026-11-18
 
 - [x] Verify public source, MIT signal, development version and historical PR45 state.

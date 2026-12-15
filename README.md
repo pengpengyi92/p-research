@@ -1,18 +1,50 @@
 # P-Research: The Open AI Research Commons
 
+[![Stars](https://img.shields.io/github/stars/pengpengyi92/p-research?style=flat)](https://github.com/pengpengyi92/p-research/stargazers)
+[![Forks](https://img.shields.io/github/forks/pengpengyi92/p-research)](https://github.com/pengpengyi92/p-research/forks)
+[![Open issues](https://img.shields.io/github/issues/pengpengyi92/p-research)](https://github.com/pengpengyi92/p-research/issues)
+[![Paper library CI](https://github.com/pengpengyi92/p-research/actions/workflows/library.yml/badge.svg?branch=main)](https://github.com/pengpengyi92/p-research/actions/workflows/library.yml)
+[![Weekly discovery](https://github.com/pengpengyi92/p-research/actions/workflows/weekly.yml/badge.svg?branch=main)](https://github.com/pengpengyi92/p-research/actions/workflows/weekly.yml)
+[![License](https://img.shields.io/github/license/pengpengyi92/p-research)](LICENSE)
+[![Paper library](https://img.shields.io/badge/Paper_Library-permanent_IDs-266551)](https://pengpengyi92.github.io/p-research/ide/#all)
+[![Literature reviews](https://img.shields.io/badge/Literature_Reviews-LR001_%2B_LR002-665792)](paper/literature-review/README.md)
+[![Research website](https://img.shields.io/badge/Research_Website-GitHub_Pages-245880)](https://pengpengyi92.github.io/p-research/)
+[![Last update](https://img.shields.io/github/last-commit/pengpengyi92/p-research/main)](https://github.com/pengpengyi92/p-research/commits/main/)
+
 <p align="center">
   <img src="assets/p-research-book-nap.webp" alt="Xiao G in a green bandana, peacefully napping on an open book among stacks of books" width="100%">
 </p>
 
 A public **AI-first research commons** for agents, RAG, memory, models, multimodal systems and rigorous evaluation. Quant × AI remains an application branch, not the organizing center of the new repository catalog. The existing arXiv/survey pipeline, quantitative examples and historical charter are preserved.
 
-## 2026-11-18 - HKUDS AutoSwarm under AI
+## Research IDE
+
+**[Open the Research IDE](https://pengpengyi92.github.io/p-research/ide/)** · [Paper Library](https://pengpengyi92.github.io/p-research/ide/#all) · [Literature Reviews](https://pengpengyi92.github.io/p-research/ide/#reviews) · [Research Topics](https://pengpengyi92.github.io/p-research/ide/#topics)
+
+[Research Proposals](#new-research-proposal) · [Experiments & Benchmarks](docs/harness/README.md) · [Publications](docs/papers/README.md) · [Research Community](https://github.com/pengpengyi92/p-research/discussions/25)
+
+Start with [PagedAttention](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000002).
+Compare its memory allocation question with [LR001](https://pengpengyi92.github.io/p-research/ide/#review/LR001),
+then open [LR002](https://pengpengyi92.github.io/p-research/ide/#review/LR002) for a different question:
+what counts as evidence that an agent finished a task? The initial ten selections are based on
+primary abstracts. Neither review reports an independent reproduction.
+
+This is an independently curated commons, **not a conference or peer-reviewed venue**.
+The eight library tracks classify papers across the six existing discovery pillars.
+Weekly collection does not certify reading or replication. Personal status, bookmarks and
+drafts stay in this browser. Export notes before clearing site storage.
+
+[Add a paper, rebuild or verify the registry](paper/LIBRARY.md) · [Source records](paper/literature-review/sources.json) · [Weekly archive](data/index.md)
+
+## Research updates
+
+### 2026-11-18 - HKUDS AutoSwarm under AI
 
 [AutoSwarm 收录卡](repo/ai/agents-and-swarms/autoswarm.md) · [AI 分类](repo/ai/README.md)。
 研究视角：单 Agent baseline、交接可靠性与协作成本。
 固定 `2.0.0.dev0` 开发快照；本轮未安装或运行上游 Agent。
 
-## 2026-11-13 — HKUDS AgentPilot 9B Policy Learning DD
+### 2026-11-13 — HKUDS AgentPilot 9B Policy Learning DD
 
 [**Full technical research note**](docs/research/2026-11-13-hkuds-agentpilot-9b-policy-learning.md) — Qwen3.5-9B strategy proposer, UCB/Textual policy learning, held-out C benchmark reconciliation, VRAM/token economics, and a read-only local-first PFICC automation research proposal. Independent experiments NOT_RUN; private interactions excluded.
 

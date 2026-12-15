@@ -12,6 +12,12 @@ Define the research question, dated search interval, databases, exact queries, i
 
 ## Sources and evidence
 
+Literature Discovery → Paper Collection → Literature Review → Research Gap → Research Hypothesis → Experiments → Research Output.
+
+Use both the original review citation and its permanent PR-PAPER identifier.
+Link to the IDE record, include the primary source and note abstract, full-text
+and reproduction evidence separately. See the [registry protocol](../LIBRARY.md).
+
 | Stable ID | Primary source and version | Problem / contribution | Evidence level | Limitations and context |
 | --- | --- | --- | --- | --- |
 | TBD | TBD | TBD | PROPOSED | TBD |

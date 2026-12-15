@@ -1,3 +1,9 @@
+## 2026-12-15 — Paper Library & Research IDE
+
+- Added the [Research IDE](https://pengpengyi92.github.io/p-research/ide/), stable paper routes and eight browsing tracks. No existing weekly series, example, survey or homepage image was replaced.
+- Linked LR001/LR002 and their ten source records in both directions. Added publication provenance, limitations and proposed studies. Retained previous review references and distinguished personal status from evidence.
+- Added `presearch library add|build|check`, the permanent alias ledger and a generated web projection. Weekly sweeps now refresh both. [Maintainer guide](paper/LIBRARY.md).
+
 ## 2026-11-13 — HKUDS AgentPilot model/policy-learning note
 
 Added official-source-only deep dive of AgentPilot's Qwen3.5-9B proposer, held-out benchmark evaluation, local inference memory/cost model and proposed PFICC research-automation prototype. No personal screenshots or private DD records synced. Research-only, no models executed.

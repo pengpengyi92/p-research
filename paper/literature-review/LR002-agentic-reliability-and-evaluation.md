@@ -13,15 +13,17 @@
 
 What is the distinction between an agent that can act, an agent that learns from feedback, and an agent that reliably delivers a useful, safe, evidence-backed result? Selected five foundational public primary sources first posted in 2022–2024. Search on 2026-12-15: ReAct reasoning and acting, Reflexion verbal feedback, AgentBench agent evaluation, SWE-bench issue resolution, AgentDojo security evaluation. Include agent methods and benchmarks that connect reasoning, action or verification to an observable outcome. Exclude model-only benchmark rankings, blog summaries and unverified claims. The selection is purposive, not systematic or a claim about the newest frontier. Full-text and broader follow-up searches are pending.
 
+[Open LR002 in Research IDE](https://pengpengyi92.github.io/p-research/ide/#review/LR002)
+
 ## Related work and comparison
 
 | ID | Work | Contribution (abstract-level paraphrase) | Evaluation question |
 | --- | --- | --- | --- |
-| LR002-01 | ReAct | Interleaves reasoning with task actions and environmental information. | How often does use of an external tool correct, rather than amplify, a reasoning error? |
-| LR002-02 | Reflexion | Keeps linguistic feedback from previous attempts in episodic memory instead of updating model weights. | How much benefit derives from feedback quality, retry count, or extra tokens? |
-| LR002-03 | AgentBench | Tests agent behavior across a range of interactive environments with multi-step tasks. | Do task results generalize across environments without cherry-picking? |
-| LR002-04 | SWE-bench | Evaluates changes to real repositories in response to issue descriptions. | Do task-specific execution tests support the claimed resolution? |
-| LR002-05 | AgentDojo | An extensible evaluation environment for tool users exposed to untrusted data, including tests for utility and security. | Can security constraints preserve task completion under the same resource budget? |
+| LR002-01 · [PR-PAPER-000006](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000006) | ReAct | Interleaves reasoning with task actions and environmental information. | How often does use of an external tool correct, rather than amplify, a reasoning error? |
+| LR002-02 · [PR-PAPER-000007](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000007) | Reflexion | Keeps linguistic feedback from previous attempts in episodic memory instead of updating model weights. | How much benefit derives from feedback quality, retry count, or extra tokens? |
+| LR002-03 · [PR-PAPER-000008](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000008) | AgentBench | Tests agent behavior across a range of interactive environments with multi-step tasks. | Do task results generalize across environments without cherry-picking? |
+| LR002-04 · [PR-PAPER-000009](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000009) | SWE-bench | Evaluates changes to real repositories in response to issue descriptions. | Do task-specific execution tests support the claimed resolution? |
+| LR002-05 · [PR-PAPER-000010](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000010) | AgentDojo | An extensible evaluation environment for tool users exposed to untrusted data, including tests for utility and security. | Can security constraints preserve task completion under the same resource budget? |
 
 The rows summarize primary abstracts, not this project's independent observations. The papers use different environments, models, action spaces, budgets and scoring. Their scores cannot be treated as directly comparable.
 

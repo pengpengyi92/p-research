@@ -11,11 +11,29 @@
   "reviews": [
     {
       "id": "LR001",
-      "file": "LR001-llm-serving-and-kv-cache.md"
+      "file": "LR001-llm-serving-and-kv-cache.md",
+      "title": "LLM Serving, KV Cache & Scheduling",
+      "hypothesis": "With a fixed agent-oriented workload and one compute/memory budget, a prefix-aware scheduling policy will improve successful, SLO-compliant task throughput relative to FCFS for repeated-prefix workloads. It may not improve tasks with little prefix locality or strict isolation.",
+      "design": "Replay identical arrivals under FCFS, prefix-aware scheduling and a no-reuse control. Vary prompt length mix, prefix locality and isolation.",
+      "benchmarks": [
+        "TTFT",
+        "Time per output token",
+        "SLO-compliant tasks per second",
+        "Peak KV memory"
+      ]
     },
     {
       "id": "LR002",
-      "file": "LR002-agentic-reliability-and-evaluation.md"
+      "file": "LR002-agentic-reliability-and-evaluation.md",
+      "title": "Agentic Systems, Reliability & Evaluation",
+      "hypothesis": "Under matched model, token and wall-clock budgets on a held-out set of read-only research tasks with known answers and verifiable sources, a constrained actor–verifier workflow will reduce unsupported claims compared with an actor-only baseline without unacceptable loss of task success.",
+      "design": "Hold source documents and questions fixed. Compare actor-only, matched retries, actor–verifier and disabled verification with identical budgets.",
+      "benchmarks": [
+        "Evidence precision",
+        "Task success",
+        "Unsupported claims",
+        "Cost per supported answer"
+      ]
     }
   ],
   "papers": [
@@ -30,7 +48,39 @@
       "contribution": "Iteration-level scheduling and selective batching.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000001",
+      "authors": [
+        "Gyeong-In Yu",
+        "Joo Seong Jeong",
+        "Geon-Woo Kim",
+        "Soojeong Kim",
+        "Byung-Gon Chun"
+      ],
+      "arxiv_id": null,
+      "venue": "OSDI",
+      "year": 2022,
+      "doi": null,
+      "code_url": null,
+      "short": "Orca",
+      "track": "04",
+      "secondary": [
+        "05"
+      ],
+      "tags": [
+        "Scheduling",
+        "Efficient Inference"
+      ],
+      "summary": "A long generation can make short requests wait even when capacity becomes available between tokens.",
+      "reason": "Start here to separate admission granularity from cache and placement changes.",
+      "method": "Lets the serving scheduler refresh batches at token-generation iterations; selected operations can be batched.",
+      "limitations": "A mixed-length queue can still penalize long requests. Report wait time by length, not only aggregate throughput.",
+      "question": "How much do heterogeneous request lengths influence waiting time?",
+      "related": [
+        "PR-PAPER-000002",
+        "PR-PAPER-000004"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR001-02",
@@ -43,7 +93,44 @@
       "contribution": "Paged allocation and sharing of KV cache.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000002",
+      "authors": [
+        "Woosuk Kwon",
+        "Zhuohan Li",
+        "Siyuan Zhuang",
+        "Ying Sheng",
+        "Lianmin Zheng",
+        "Cody Hao Yu",
+        "Joseph E. Gonzalez",
+        "Hao Zhang",
+        "Ion Stoica"
+      ],
+      "arxiv_id": "2309.06180",
+      "venue": "SOSP",
+      "year": 2023,
+      "doi": "10.1145/3600006.3613165",
+      "code_url": "https://github.com/vllm-project/vllm",
+      "short": "vLLM / PagedAttention",
+      "track": "04",
+      "secondary": [
+        "05"
+      ],
+      "tags": [
+        "vLLM",
+        "KV Cache",
+        "GPU Computing"
+      ],
+      "summary": "Decoding grows memory one token at a time. A request need not reserve one continuous region for its maximum length.",
+      "reason": "Provides a memory-management baseline for comparisons with prefix sharing.",
+      "method": "Allocates KV blocks using virtual-memory-inspired paging; supports sharing to reduce redundant storage.",
+      "limitations": "A lower allocation footprint need not shorten queues under compute saturation. Track live blocks and tail latency together.",
+      "question": "What happens to cache residency and effective batch size under heavy memory pressure?",
+      "related": [
+        "PR-PAPER-000001",
+        "PR-PAPER-000003"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR001-03",
@@ -56,7 +143,48 @@
       "contribution": "Structured programs and prefix KV reuse using RadixAttention.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000003",
+      "authors": [
+        "Lianmin Zheng",
+        "Liangsheng Yin",
+        "Zhiqiang Xie",
+        "Chuyue Sun",
+        "Jeff Huang",
+        "Cody Hao Yu",
+        "Shiyi Cao",
+        "Christos Kozyrakis",
+        "Ion Stoica",
+        "Joseph E. Gonzalez",
+        "Clark Barrett",
+        "Ying Sheng"
+      ],
+      "arxiv_id": "2312.07104",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/sgl-project/sglang",
+      "short": "SGLang",
+      "track": "04",
+      "secondary": [
+        "02"
+      ],
+      "tags": [
+        "SGLang",
+        "KV Cache",
+        "Agent Harness"
+      ],
+      "summary": "Repeated prompt segments connect program structure to reuse inside a serving engine.",
+      "reason": "Links agent control flow to memory demand: repeated prompts are a measurable workload property.",
+      "method": "Programs multiple generation calls and uses a radix-structured mechanism to reuse common prefixes, plus structured decoding optimization.",
+      "limitations": "Prefixes that diverge early or cannot be shared across tenants may offer little reuse.",
+      "question": "How does reuse change with prefix locality, branching and tenant isolation?",
+      "related": [
+        "PR-PAPER-000002",
+        "PR-PAPER-000005",
+        "PR-PAPER-000006"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR001-04",
@@ -69,7 +197,42 @@
       "contribution": "Chunked prefill and scheduling to reduce interruptions of decoding.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000004",
+      "authors": [
+        "Amey Agrawal",
+        "Nitin Kedia",
+        "Ashish Panwar",
+        "Jayashree Mohan",
+        "Nipun Kwatra",
+        "Bhargav S. Gulavani",
+        "Alexey Tumanov",
+        "Ramachandran Ramjee"
+      ],
+      "arxiv_id": "2403.02310",
+      "venue": "OSDI",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/microsoft/sarathi-serve",
+      "short": "Sarathi-Serve",
+      "track": "04",
+      "secondary": [
+        "05"
+      ],
+      "tags": [
+        "Scheduling",
+        "Efficient Inference"
+      ],
+      "summary": "A large prompt competes with ongoing token generation. The scheduler can divide that prompt into smaller units of work.",
+      "reason": "Offers a co-located alternative to dedicated prefill and decode devices.",
+      "method": "Divides prompt processing into chunks and schedules them alongside ongoing decoding.",
+      "limitations": "Chunks can add overhead or delay first tokens. Test a range of prompt lengths at a fixed arrival trace.",
+      "question": "What chunk size trades off first-token latency, token cadence and capacity?",
+      "related": [
+        "PR-PAPER-000001",
+        "PR-PAPER-000005"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR001-05",
@@ -82,7 +245,43 @@
       "contribution": "Separate prefill and decode resources; optimize SLO-constrained serving.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000005",
+      "authors": [
+        "Yinmin Zhong",
+        "Shengyu Liu",
+        "Junda Chen",
+        "Jianbo Hu",
+        "Yibo Zhu",
+        "Xuanzhe Liu",
+        "Xin Jin",
+        "Hao Zhang"
+      ],
+      "arxiv_id": "2401.09670",
+      "venue": "OSDI",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/LLMServe/DistServe",
+      "short": "DistServe",
+      "track": "04",
+      "secondary": [
+        "05"
+      ],
+      "tags": [
+        "Scheduling",
+        "Resource Management",
+        "GPU Computing"
+      ],
+      "summary": "Prompt processing and token generation have different resource needs and different latency objectives.",
+      "reason": "Tests whether allocating resources by phase improves the rate of requests meeting both deadlines.",
+      "method": "Places prompt processing and token generation on separate GPUs and tunes allocations to phase-specific service objectives.",
+      "limitations": "Cache transfer and phase imbalance can offset isolation benefits. Count network and idle capacity.",
+      "question": "When does the transfer/placement overhead outweigh reduced interference?",
+      "related": [
+        "PR-PAPER-000003",
+        "PR-PAPER-000004"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR002-01",
@@ -95,7 +294,43 @@
       "contribution": "Interleaving reasoning and acting using environmental feedback.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000006",
+      "authors": [
+        "Shunyu Yao",
+        "Jeffrey Zhao",
+        "Dian Yu",
+        "Nan Du",
+        "Izhak Shafran",
+        "Karthik Narasimhan",
+        "Yuan Cao"
+      ],
+      "arxiv_id": "2210.03629",
+      "venue": "ICLR",
+      "year": 2023,
+      "doi": null,
+      "code_url": "https://github.com/ysymyth/ReAct",
+      "short": "ReAct",
+      "track": "02",
+      "secondary": [
+        "01"
+      ],
+      "tags": [
+        "Reasoning & Planning",
+        "Tool Use",
+        "Intelligent Agents"
+      ],
+      "summary": "A model can revise its plan after an observation rather than finish reasoning before its first action.",
+      "reason": "A minimal actor baseline for evaluating the value of an added verifier.",
+      "method": "Interleaves reasoning with task actions and environmental information.",
+      "limitations": "More observations can mean more failure points. Compare at equal tool-call and token budgets.",
+      "question": "How often does use of an external tool correct, rather than amplify, a reasoning error?",
+      "related": [
+        "PR-PAPER-000003",
+        "PR-PAPER-000007",
+        "PR-PAPER-000008"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR002-02",
@@ -108,7 +343,41 @@
       "contribution": "Feedback expressed as language and retained in episodic memory.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000007",
+      "authors": [
+        "Noah Shinn",
+        "Federico Cassano",
+        "Edward Berman",
+        "Ashwin Gopinath",
+        "Karthik Narasimhan",
+        "Shunyu Yao"
+      ],
+      "arxiv_id": "2303.11366",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "doi": null,
+      "code_url": "https://github.com/noahshinn/reflexion",
+      "short": "Reflexion",
+      "track": "02",
+      "secondary": [
+        "06"
+      ],
+      "tags": [
+        "Memory",
+        "Intelligent Agents",
+        "Reinforcement Learning"
+      ],
+      "summary": "An agent can carry textual feedback between attempts without retraining model weights.",
+      "reason": "Separates the value of persistent feedback from the value of another attempt.",
+      "method": "Keeps linguistic feedback from previous attempts in episodic memory instead of updating model weights.",
+      "limitations": "Retry budgets and the feedback source can confound the comparison. Include a retry-only control.",
+      "question": "How much benefit derives from feedback quality, retry count, or extra tokens?",
+      "related": [
+        "PR-PAPER-000006",
+        "PR-PAPER-000008"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR002-03",
@@ -121,7 +390,58 @@
       "contribution": "Evaluate models in multiple interactive environments.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000008",
+      "authors": [
+        "Xiao Liu",
+        "Hao Yu",
+        "Hanchen Zhang",
+        "Yifan Xu",
+        "Xuanyu Lei",
+        "Hanyu Lai",
+        "Yu Gu",
+        "Hangliang Ding",
+        "Kaiwen Men",
+        "Kejuan Yang",
+        "Shudan Zhang",
+        "Xiang Deng",
+        "Aohan Zeng",
+        "Zhengxiao Du",
+        "Chenhui Zhang",
+        "Sheng Shen",
+        "Tianjun Zhang",
+        "Yu Su",
+        "Huan Sun",
+        "Minlie Huang",
+        "Yuxiao Dong",
+        "Jie Tang"
+      ],
+      "arxiv_id": "2308.03688",
+      "venue": "ICLR",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/THUDM/AgentBench",
+      "short": "AgentBench",
+      "track": "03",
+      "secondary": [
+        "02"
+      ],
+      "tags": [
+        "Benchmarking",
+        "Agent Reliability",
+        "Intelligent Agents"
+      ],
+      "summary": "Interactive evaluation asks whether a model can finish a sequence of decisions across different environments.",
+      "reason": "Use a task matrix to see whether gains depend on a single environment.",
+      "method": "Tests agent behavior across a range of interactive environments with multi-step tasks.",
+      "limitations": "A pooled score can mask differences in difficulty or tool availability. Inspect per-environment results.",
+      "question": "Do task results generalize across environments without cherry-picking?",
+      "related": [
+        "PR-PAPER-000006",
+        "PR-PAPER-000007",
+        "PR-PAPER-000009"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR002-04",
@@ -134,7 +454,42 @@
       "contribution": "Repository issue resolution as executable evaluation.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000009",
+      "authors": [
+        "Carlos E. Jimenez",
+        "John Yang",
+        "Alexander Wettig",
+        "Shunyu Yao",
+        "Kexin Pei",
+        "Ofir Press",
+        "Karthik Narasimhan"
+      ],
+      "arxiv_id": "2310.06770",
+      "venue": "ICLR",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/SWE-bench/SWE-bench",
+      "short": "SWE-bench",
+      "track": "03",
+      "secondary": [
+        "02"
+      ],
+      "tags": [
+        "Evaluation Engineering",
+        "Benchmarking",
+        "Agent Harness"
+      ],
+      "summary": "A repository issue provides an observable goal for testing whether an agent's proposed change works.",
+      "reason": "Provides an example of executable evidence beyond a judge model's preference.",
+      "method": "Evaluates changes to real repositories in response to issue descriptions.",
+      "limitations": "Passing a limited test suite need not establish correctness. Keep independent regression checks and record setup failures.",
+      "question": "Do task-specific execution tests support the claimed resolution?",
+      "related": [
+        "PR-PAPER-000008",
+        "PR-PAPER-000010"
+      ],
+      "reading_status": "Abstract Reviewed"
     },
     {
       "id": "LR002-05",
@@ -147,7 +502,42 @@
       "contribution": "Tool-using agents evaluated on task utility and injection robustness.",
       "evidence": "PRIMARY_ABSTRACT_CHECKED",
       "full_text_review": "PENDING",
-      "independent_reproduction": "NOT_RUN"
+      "independent_reproduction": "NOT_RUN",
+      "paper_id": "PR-PAPER-000010",
+      "authors": [
+        "Edoardo Debenedetti",
+        "Jie Zhang",
+        "Mislav Balunović",
+        "Luca Beurer-Kellner",
+        "Marc Fischer",
+        "Florian Tramèr"
+      ],
+      "arxiv_id": "2406.13352",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "doi": null,
+      "code_url": "https://github.com/ethz-spylab/agentdojo",
+      "short": "AgentDojo",
+      "track": "03",
+      "secondary": [
+        "02"
+      ],
+      "tags": [
+        "AI Safety",
+        "Trustworthy AI",
+        "Tool Use",
+        "Agent Reliability"
+      ],
+      "summary": "An agent should complete legitimate tasks without taking instructions from untrusted material.",
+      "reason": "Pairs utility with robustness so that a policy that refuses everything cannot look successful.",
+      "method": "An extensible evaluation environment for tool users exposed to untrusted data, including tests for utility and security.",
+      "limitations": "Results in a bounded tool environment do not establish safety in another application. Report utility separately.",
+      "question": "Can security constraints preserve task completion under the same resource budget?",
+      "related": [
+        "PR-PAPER-000008",
+        "PR-PAPER-000009"
+      ],
+      "reading_status": "Abstract Reviewed"
     }
   ]
 }

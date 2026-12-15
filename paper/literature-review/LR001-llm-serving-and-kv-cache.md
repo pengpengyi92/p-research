@@ -13,15 +13,17 @@
 
 How do scheduling, KV-memory management and phase placement affect useful LLM inference capacity under latency constraints? This purposive foundational sample covers five primary sources published or first posted in 2022–2024. Search on 2026-12-15: Orca iteration scheduling, PagedAttention vLLM, SGLang RadixAttention, Sarathi-Serve chunked prefill, DistServe phase disaggregation. Include papers introducing systems mechanisms for autoregressive serving. Exclude training-only work, benchmarks without a serving mechanism and unverified secondary reports. Primary abstracts were consulted; full texts and newer related work are queued. This is not an exhaustive review.
 
+[Open LR001 in Research IDE](https://pengpengyi92.github.io/p-research/ide/#review/LR001)
+
 ## Related work, mechanism and comparison axis
 
 | ID | Work | Contribution (abstract-level paraphrase) | A question for later verification |
 | --- | --- | --- | --- |
-| LR001-01 | Orca | Lets the serving scheduler refresh batches at token-generation iterations; selected operations can be batched. | How much do heterogeneous request lengths influence waiting time? |
-| LR001-02 | vLLM / PagedAttention | Allocates KV blocks using virtual-memory-inspired paging; supports sharing to reduce redundant storage. | What happens to cache residency and effective batch size under heavy memory pressure? |
-| LR001-03 | SGLang | Programs multiple generation calls and uses a radix-structured mechanism to reuse common prefixes, plus structured decoding optimization. | How does reuse change with prefix locality, branching and tenant isolation? |
-| LR001-04 | Sarathi-Serve | Divides prompt processing into chunks and schedules them alongside ongoing decoding. | What chunk size trades off first-token latency, token cadence and capacity? |
-| LR001-05 | DistServe | Places prompt processing and token generation on separate GPUs and tunes allocations to phase-specific service objectives. | When does the transfer/placement overhead outweigh reduced interference? |
+| LR001-01 · [PR-PAPER-000001](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000001) | Orca | Lets the serving scheduler refresh batches at token-generation iterations; selected operations can be batched. | How much do heterogeneous request lengths influence waiting time? |
+| LR001-02 · [PR-PAPER-000002](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000002) | vLLM / PagedAttention | Allocates KV blocks using virtual-memory-inspired paging; supports sharing to reduce redundant storage. | What happens to cache residency and effective batch size under heavy memory pressure? |
+| LR001-03 · [PR-PAPER-000003](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000003) | SGLang | Programs multiple generation calls and uses a radix-structured mechanism to reuse common prefixes, plus structured decoding optimization. | How does reuse change with prefix locality, branching and tenant isolation? |
+| LR001-04 · [PR-PAPER-000004](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000004) | Sarathi-Serve | Divides prompt processing into chunks and schedules them alongside ongoing decoding. | What chunk size trades off first-token latency, token cadence and capacity? |
+| LR001-05 · [PR-PAPER-000005](https://pengpengyi92.github.io/p-research/ide/#paper/PR-PAPER-000005) | DistServe | Places prompt processing and token generation on separate GPUs and tunes allocations to phase-specific service objectives. | When does the transfer/placement overhead outweigh reduced interference? |
 
 All mechanisms above are based on the cited primary abstracts. The original authors report system evaluations, but we do not transfer their numeric speedups across different hardware, model sizes, traffic, SLO definitions or comparators.
 

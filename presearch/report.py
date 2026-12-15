@@ -137,6 +137,8 @@ def write_docs_landing(db: PaperDatabase, docs_root: Path) -> Path:
     lines: list[str] = [
         "# 🌲 P-Research",
         "",
+        "[Open the Research IDE](./ide/) · [Paper library](./ide/#all) · [Literature reviews](./ide/#reviews)",
+        "",
         "A self-updating, continuously running frontier-AI research intelligence.",
         "Weekly arXiv sweeps · living paper database · growing systematic survey.",
         "",

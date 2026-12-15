@@ -1,3 +1,17 @@
+## Paper Library & Research IDE · 2026-12-15
+
+**Baseline** → 121 passing regression tests. Two independent review files and 1,682 weekly JSONL rows. Can an edition, title or track change without changing the paper's public ID?
+
+**Change** → Version permanent aliases in data/library/ids.json. Project the two sources and manual intake into a static reader; keep historic research workflows and the cover intact.
+
+**Measure** → Freeze the ten LR citations and weekly snapshot at ecb0f89. Check alias conflicts, removals and revised URLs, ingest three metadata formats, reject bad references, compare generated outputs. Run `python -X utf8 -m unittest discover -s tests` and the [browser checks](scripts/check-library.mjs). On desktop and simulated 390/320 px mobile verify reading, note isolation, reload, bookmarks, search, collections and routes.
+
+**Result** → Local release candidate: 128/128 tests; 1,692 unique IDs; all ten paired citations resolve. The 21 distinct article, arXiv and code links returned HTTP 200 on 2026-12-15. Real metadata lookups returned 2017/8 authors (arXiv 1706.03762), 2015/3 (Crossref 10.1038/nature14539), and 2022/5 (USENIX Orca). No evaluation of paper claims. Research results and phone hardware performance UNMEASURED.
+
+**Trade-off** → Static downloads and browser-local notes keep the public site independent of an account or server. Search loads the metadata index; local notes are not synchronized. Title-derived topics are heuristic. No PDF mirrors.
+
+**Next Action** → Confirm the next automatic sweep retains prior IDs and audit high-traffic classifications against actual papers.
+
 ## AutoSwarm AI reference update - 2026-11-18
 
 Baseline: 112 Python tests and existing public catalogs. Change: pinned current

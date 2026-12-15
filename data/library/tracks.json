@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01",
+    "title": "Foundation Models & Reasoning",
+    "topics": [
+      "Large Language Models",
+      "Test-time Compute",
+      "Reasoning & Planning",
+      "Verifiers",
+      "Foundation Models"
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Agentic Systems",
+    "topics": [
+      "Intelligent Agents",
+      "Multi-Agent Systems",
+      "Agent Harness",
+      "RAG",
+      "Memory",
+      "Tool Use"
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Reliability & Evaluation",
+    "topics": [
+      "Agent Reliability",
+      "Benchmarking",
+      "Evaluation Engineering",
+      "AI Safety",
+      "Trustworthy AI"
+    ]
+  },
+  {
+    "id": "04",
+    "title": "LLM Serving & Inference",
+    "topics": [
+      "vLLM",
+      "SGLang",
+      "KV Cache",
+      "Scheduling",
+      "Speculative Decoding",
+      "Efficient Inference"
+    ]
+  },
+  {
+    "id": "05",
+    "title": "AI Infrastructure",
+    "topics": [
+      "GPU Computing",
+      "CUDA",
+      "Distributed Training",
+      "HPC",
+      "Heterogeneous Computing",
+      "Resource Management"
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Learning & Decision Intelligence",
+    "topics": [
+      "Machine Learning",
+      "Reinforcement Learning",
+      "Optimization",
+      "Decision-making",
+      "Complex Systems"
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Multimodal Intelligence",
+    "topics": [
+      "Vision-Language Models",
+      "Video Understanding",
+      "Audio Intelligence",
+      "World Models"
+    ]
+  },
+  {
+    "id": "08",
+    "title": "Quant & Financial Intelligence",
+    "topics": [
+      "Quantitative Research",
+      "Financial Foundation Models",
+      "Alpha Research",
+      "Portfolio Optimization",
+      "Financial Agents"
+    ]
+  }
+]

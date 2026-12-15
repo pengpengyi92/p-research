@@ -1,0 +1,28 @@
+<svg viewBox="0 0 420 156" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#a3cdb3">
+<defs>
+  <pattern width="5" height="5" patternUnits="userSpaceOnUse" id="hatch"><path d="M0 5L5 0" stroke-width=".65"/></pattern>
+  <path id="star" d="M0-6Q0 0-5 0Q0 0 0 6Q0 0 5 0Q0 0 0-6" fill="#cee5bf" stroke-width=".6"/>
+  <g id="page">
+    <path d="M216 135Q189 112 99 121L126 82Q184 76 216 105" stroke-width="2"/>
+    <path d="M216 131Q183 109 109 117L133 76Q185 72 216 105L216 131" fill="url(#hatch)"/>
+    <path d="M216 126Q182 100 117 110L141 69Q187 64 216 105Z" fill="#17241f"/>
+    <path d="M216 125Q185 95 128 104L149 64Q193 61 216 105L216 125Z" fill="#17241f"/>
+    <path d="M216 125Q184 89 138 101L159 61Q194 61 216 105" />
+    <path d="M216 124Q198 90 156 96L168 58Q196 60 216 105Z" fill="#17241f"/>
+    <path d="M160 94Q199 89 215 123M164 90Q193 88 209 111M165 86Q186 84 205 102M167 82Q186 80 202 97M169 78Q185 77 198 90M171 74Q186 74 195 84M173 70Q185 71 192 79M175 66Q182 67 188 73" stroke-width=".65"/>
+  </g>
+</defs>
+<g stroke-width=".7" opacity=".64">
+ <path d="M28 108H400M216 7V151M56 61H387" stroke-dasharray="2 5"/>
+ <ellipse cx="216" cy="79" rx="173" ry="43" transform="rotate(-13 216 79)"/>
+ <ellipse cx="216" cy="79" rx="134" ry="39" transform="rotate(19 216 79)"/>
+ <circle cx="216" cy="77" r="63" stroke-dasharray="1 4"/>
+ <circle cx="216" cy="77" r="55"/>
+ <circle cx="216" cy="77" r="42" stroke-dasharray="5 4"/>
+ <path d="M82 32L114 84L165 40L216 78L260 18L323 73L371 35"/>
+</g>
+<g fill="#abccac"><circle cx="82" cy="32" r="2"/><circle cx="260" cy="18" r="2"/><circle cx="323" cy="73" r="2.4"/><circle cx="114" cy="84" r="3"/><circle cx="63" cy="111" r="3"/><circle cx="371" cy="35" r="2"/></g>
+<use href="#page"/><use href="#page" transform="translate(432) scale(-1 1)"/>
+<g transform="translate(216 58)" fill="#ecd094" stroke="#ecd094"><path d="M0-23Q2-2 15 0Q2 2 0 23Q-2 2-15 0Q-2-2 0-23"/><path d="M-10-10L10 10M10-10L-10 10"/></g>
+<use href="#star" x="139" y="40"/><use href="#star" x="286" y="47"/><use href="#star" x="354" y="100"/><use href="#star" x="66" y="73"/><use href="#star" x="312" y="23"/><use href="#star" x="190" y="25"/>
+</svg>

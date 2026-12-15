@@ -126,7 +126,14 @@ def main(argv: list[str] | None = None) -> int:
 
     version = subparsers.add_parser("version")
 
+    from presearch import library
+    library_parser = library.configure(subparsers)
     args = parser.parse_args(argv)
+    if args.command == "library":
+        try:
+            return _emit(library.run(PROJECT_ROOT, args))
+        except (ValueError, OSError, KeyError, IndexError) as exc:
+            library_parser.error(str(exc))
 
     if args.command == "weekly":
         data_root = Path(args.data_root)

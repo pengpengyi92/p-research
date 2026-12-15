@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Read the independent P-Research paper library, follow evidence through literature reviews, and keep a local research notebook."
+    />
+    <title>Paper Library · P-Research</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./reader.js"></script>
+  </head>
+  <body>
+    <a href="#workspace" class="skip">Skip to workspace</a>
+    <aside id="rail" aria-label="Library navigation">
+      <a class="brand" href="#featured"
+        ><img src="./mark.svg" width="34" height="34" alt="" />P-Research</a
+      >
+      <nav id="navigation"></nav>
+      <div class="imprint">
+        An independent research commons. Not a conference or peer-reviewed
+        venue.
+      </div>
+    </aside>
+    <button id="scrim" aria-label="Dismiss navigation" hidden></button>
+    <div id="desk">
+      <header>
+        <button
+          id="menu"
+          class="icon"
+          aria-controls="rail"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        ></button>
+        <a href="#featured" class="crumb"><span>Research IDE</span></a>
+        <span id="trail"></span>
+        <div class="tools">
+          <a
+            id="repository"
+            href="https://github.com/pengpengyi92/p-research"
+            aria-label="GitHub repository"
+          ></a>
+          <button id="theme" class="icon"></button>
+        </div>
+      </header>
+      <main id="workspace" tabindex="-1">
+        <p role="status">Loading the catalogue…</p>
+      </main>
+    </div>
+    <div id="live" role="status"></div>
+  </body>
+</html>

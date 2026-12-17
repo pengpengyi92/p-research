@@ -17,6 +17,18 @@
 
 A public **AI-first research commons** for agents, RAG, memory, models, multimodal systems and rigorous evaluation. Quant × AI remains an application branch, not the organizing center of the new repository catalog. The existing arXiv/survey pipeline, quantitative examples and historical charter are preserved.
 
+## Pengyi Peng — Professional Homepages
+
+Three complementary public websites for Pengyi Peng's work across AI, quantitative research and finance.
+
+| Website | Focus |
+| --- | --- |
+| [Personal Homepage](https://pengyi-peng.pages.dev/) | Professional profile, education, selected projects and technical work across Quant, Finance and AI. |
+| [Research Homepage](https://pengyi-research-home.pages.dev/) | AI research interests, literature reviews, research proposals, experiments and research outputs. |
+| [Finance & Investment Homepage](https://pengyi-investment-finance.pages.dev/) | Quantitative research, systematic investing, fundamental equity, macro and FICC. |
+
+P-Research is the open AI research commons; the three homepages provide complementary professional context. See the [website directory](website/README.md) for the public reference record.
+
 ## Research IDE
 
 **[Open the Research IDE](https://pengpengyi92.github.io/p-research/ide/)** · [Paper Library](https://pengpengyi92.github.io/p-research/ide/#all) · [Literature Reviews](https://pengpengyi92.github.io/p-research/ide/#reviews) · [Research Topics](https://pengpengyi92.github.io/p-research/ide/#topics)

@@ -17,6 +17,12 @@ A separate, manually curated layer of the Open AI Research Commons. The aim is t
 
 [Machine-readable source register](sources.json) · [Review template](REVIEW_TEMPLATE.md)
 
+## Research website reading list
+
+[Scientific Research Library — website import](website-reading-list.md) · [JSON snapshot](website-reading-list.json)
+
+Imported on 2026-12-18 (Asia/Shanghai): seven papers from the public Research website, including two existing permanent-ID references and five newly collected reading-list entries. This is a bibliographic collection, separate from the two existing scoping-review records; no new full-text review or reproduction is claimed.
+
 [Browse the Research IDE](https://pengpengyi92.github.io/p-research/ide/#reviews) · [Permanent paper IDs and intake](../LIBRARY.md)
 
 These are purposive scoping reviews, not systematic reviews or claims to represent the December 2026 frontier. Selected sources provide stable foundational comparisons; follow-up searches should add newer work, contrary evidence and full-text verification.

@@ -17,7 +17,7 @@
 
 A public **AI-first research commons** for agents, RAG, memory, models, multimodal systems and rigorous evaluation. Quant × AI remains an application branch, not the organizing center of the new repository catalog. The existing arXiv/survey pipeline, quantitative examples and historical charter are preserved.
 
-## Pengyi Peng — Professional Homepages
+## Pengyi Peng — Homepages
 
 Three complementary public websites for Pengyi Peng's work across AI, quantitative research and finance.
 

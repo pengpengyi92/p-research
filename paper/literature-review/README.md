@@ -17,6 +17,10 @@ A separate, manually curated layer of the Open AI Research Commons. The aim is t
 
 [Machine-readable source register](sources.json) · [Review template](REVIEW_TEMPLATE.md)
 
+## Recent single-paper literature reviews
+
+- [VIC-HTN — verifiable intent compilation](2026-12-18-VIC-HTN.md) · arXiv:2612.21640 v2 · selected full-text methods and evaluation checked; NOT_RUN / UNMEASURED. A dated supplementary reading note, separate from the foundational LR001/LR002 registry and website import; permanent IDE intake is not claimed.
+
 ## Research website reading list
 
 [Scientific Research Library — website import](website-reading-list.md) · [JSON snapshot](website-reading-list.json)

@@ -1,15 +1,15 @@
 # CUHK-Shenzhen CS / Data Science (SSE / SDS) — Research Group Distillation
 
-> Generated 2026-12-14 · scope: AI / Quant · 23 papers classified from 29 recent works.
+> Generated 2026-12-21 · scope: AI / Quant · 23 papers classified from 29 recent works.
 
 ## Method mix
 
 - RLVR / GRPO: 2
 - VLM: 1
+- Preference Optimization: 1
 - Chain-of-Thought: 1
 - KV Cache: 1
 - Memory / RAG: 1
-- Preference Optimization: 1
 - Deep Research: 1
 - Quant / Trading: 1
 
@@ -32,18 +32,18 @@
 
 ## Recent AI/Quant papers
 
-- **A Tutorial on Movable Antennas for Wireless Networks** (2025-02, cited 429) — —
-- **SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines** (2025-01, cited 363) — —
-- **SAM2-UNet: segment anything 2 makes strong encoder for natural and medical image segmentation** (2026-01, cited 360) — —
-- **A generalist medical language model for disease diagnosis assistance** (2025-01, cited 333) — —
-- **ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling** (2025-05, cited 320) — —
-- **Rate Maximization for Downlink Pinching-Antenna Systems** (2025-02, cited 253) — —
-- **6D Movable Antenna Enhanced Wireless Network via Discrete Position and Rotation Optimization** (2025-01, cited 216) — —
-- **Mamba in Speech: Towards an Alternative to Self-Attention** (2025-01, cited 179) — —
-- **LLM Fine-Tuning: Concepts, Opportunities, and Challenges** (2025-04, cited 172) — —
-- **A Unified Framework With Multimodal Fine-Tuning for Remote Sensing Semantic Segmentation** (2025-01, cited 172) — VLM
-- **Networked ISAC for Low-Altitude Economy: Coordinated Transmit Beamforming and UAV Trajectory Design** (2025-02, cited 171) — —
-- **TeleQnA: A Benchmark Dataset to Assess Large Language Models Telecommunications Knowledge** (2025-06, cited 168) — —
+- **A Tutorial on Movable Antennas for Wireless Networks** (2025-02, cited 440) — —
+- **SuperGPQA: Scaling LLM Evaluation across 285 Graduate Disciplines** (2025-01, cited 376) — —
+- **SAM2-UNet: segment anything 2 makes strong encoder for natural and medical image segmentation** (2026-01, cited 365) — —
+- **A generalist medical language model for disease diagnosis assistance** (2025-01, cited 337) — —
+- **ORLM: A Customizable Framework in Training Large Models for Automated Optimization Modeling** (2025-05, cited 328) — —
+- **Rate Maximization for Downlink Pinching-Antenna Systems** (2025-02, cited 258) — —
+- **6D Movable Antenna Enhanced Wireless Network via Discrete Position and Rotation Optimization** (2025-01, cited 220) — —
+- **Mamba in Speech: Towards an Alternative to Self-Attention** (2025-01, cited 183) — —
+- **LLM Fine-Tuning: Concepts, Opportunities, and Challenges** (2025-04, cited 175) — —
+- **Networked ISAC for Low-Altitude Economy: Coordinated Transmit Beamforming and UAV Trajectory Design** (2025-02, cited 173) — —
+- **A Unified Framework With Multimodal Fine-Tuning for Remote Sensing Semantic Segmentation** (2025-01, cited 173) — VLM
+- **TeleQnA: A Benchmark Dataset to Assess Large Language Models Telecommunications Knowledge** (2025-06, cited 172) — —
 
 ---
 _Distilled from OpenAlex affiliation search; institutional attribution follows each work's authorship metadata._

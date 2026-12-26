@@ -1,0 +1,98 @@
+{
+  "snapshot_date": "2026-12-26",
+  "source_graph": "PQuant Super Connection SCG-006.1",
+  "enrichment_edges": [
+    {
+      "source": "Oxford-Man Institute",
+      "target": "Man Group",
+      "relationship": "CORE_INDUSTRY_PARTNER",
+      "evidence": "Official OMI partnership page",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Oxford-Man Institute",
+      "target": "Man Research Laboratory",
+      "relationship": "CO_LOCATED_WITH",
+      "evidence": "Official OMI / Man Group pages",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Mihai Cucuringu",
+      "target": "Oxford-Man Institute",
+      "relationship": "ASSOCIATE_MEMBER",
+      "evidence": "Official UCLA/Oxford profile",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Mihai Cucuringu",
+      "target": "UCLA",
+      "relationship": "PROFESSOR_AT",
+      "evidence": "Official UCLA profile",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Rama Cont",
+      "target": "Oxford Mathematical & Computational Finance Group",
+      "relationship": "HEAD_OF",
+      "evidence": "Official Oxford profile",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Chao Zhang",
+      "target": "Oxford-Man Institute",
+      "relationship": "FORMER_POSTDOCTORAL_RESEARCHER_AT",
+      "evidence": "CEPR / academic biography",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Chao Zhang",
+      "target": "HKUST(GZ)",
+      "relationship": "ASSISTANT_PROFESSOR_AT",
+      "evidence": "HKUST(GZ) profile",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Chao Zhang",
+      "target": "Rama Cont",
+      "relationship": "DPhil_SUPERVISED_BY",
+      "evidence": "Public biography",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Chao Zhang",
+      "target": "Mihai Cucuringu",
+      "relationship": "DPhil_SUPERVISED_BY",
+      "evidence": "Public biography",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Oxford University",
+      "target": "Jane Street",
+      "relationship": "GRADUATE_SCHOLARSHIP_PARTNER",
+      "evidence": "Oxford scholarship page",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "FinNLP Group",
+      "target": "LLM Finance",
+      "relationship": "RESEARCHES",
+      "evidence": "FinNLP official site",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Columbia Quantum FinAI Lab",
+      "target": "LLM Finance",
+      "relationship": "RESEARCHES",
+      "evidence": "FinBen project page",
+      "confidence": "HIGH"
+    },
+    {
+      "source": "Jane Street",
+      "target": "AI/ML systematic research",
+      "relationship": "RESEARCH_CAPABILITY_NOT_LLM_SPECIFIC",
+      "evidence": "Jane Street official careers page",
+      "confidence": "MEDIUM"
+    }
+  ],
+  "guardrail": "Topic overlap, archive scope and public profile are not automatically direct employment or partnership."
+}

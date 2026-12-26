@@ -80,3 +80,18 @@ The combined analytical graph contains 1,188 edges: 1,162 source edges plus 26 e
 - https://finnlp.hkust.edu.hk/
 - https://openfin.engineering.columbia.edu/research-projects/finben
 - https://oxford-man.ox.ac.uk/visitors-programme
+
+
+## Research Addendum — Chao Zhang, Tail-GAN and Industry Engagement
+
+Chao Zhang’s public biography at Peking University states that his Oxford DPhil was mentored by Rama Cont and Mihai Cucuringu, that he subsequently worked as a postdoctoral researcher at the Oxford-Man Institute, and that he joined HKUST(GZ) as an Assistant Professor in 2024. The same biography notes invited talks at Goldman Sachs, Bank of America, Man Group and Intesa Sanpaolo. These are documented speaking engagements, not employment or formal commercial partnerships.
+
+A concrete cross-institutional research example is **“Tail-GAN: Learning to Simulate Tail Risk Scenarios,”** co-authored by Rama Cont, Mihai Cucuringu, Renyuan Xu and Chao Zhang, and published in *Management Science* (2026, Vol. 72, Issue 4, pp. 2917–2936). This provides a direct scholarly link across Oxford, UCLA / Oxford-Man and HKUST(GZ), connecting generative modelling with portfolio tail-risk scenario generation. It is generative AI for finance, not an LLM application.
+
+**Stefan Zohren role timing:** Oxford’s current profile describes him as former OMI Deputy Director. Man Group’s 2022 announcement identified him as Principal Quant at Man Group and Deputy Director at that time. Treat these as source-dated roles, not an assumption that both titles remain current.
+
+Additional sources:
+- Peking University biography of Chao Zhang: https://math.pku.edu.cn/finance/hzjl/xzbg/164299.htm
+- Tail-GAN publication record: https://ideas.repec.org/a/inm/ormnsc/v72y2026i4p2917-2936.html
+- Stefan Zohren, Oxford Engineering Science profile: https://eng.ox.ac.uk/people/stefan-zohren
+- Oxford-Man Deputy Director announcement: https://oxford-man.ox.ac.uk/new-deputy-director-appointed-at-the-oxford-man-institute/

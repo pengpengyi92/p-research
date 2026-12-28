@@ -1,6 +1,6 @@
 # HKUST Shenzhen Research Institute — Research Group Distillation
 
-> Generated 2026-12-21 · scope: AI / Quant · 1 papers classified from 1 recent works.
+> Generated 2026-12-28 · scope: AI / Quant · 1 papers classified from 1 recent works.
 
 ## Method mix
 
@@ -23,7 +23,7 @@
 
 ## Recent AI/Quant papers
 
-- **Preserving Diversity in Supervised Fine-Tuning of Large Language Models** (2025-05, cited 130) — Test-time Scaling, Preference Optimization
+- **Preserving Diversity in Supervised Fine-Tuning of Large Language Models** (2025-05, cited 131) — Test-time Scaling, Preference Optimization
 
 ---
 _Distilled from OpenAlex affiliation search; institutional attribution follows each work's authorship metadata._

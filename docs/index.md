@@ -5,25 +5,25 @@
 A self-updating, continuously running frontier-AI research intelligence.
 Weekly arXiv sweeps · living paper database · growing systematic survey.
 
-**1756 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-12-21
+**1833 papers tracked** (92 full-text verified) across 6 pillars · last sweep 2026-12-28
 
 ## Latest papers
 
-- **Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges** ([2612.31362v1](https://arxiv.org/abs/2612.31362v1)) — Multimodal / World Models
-- **CaRP: Confidence and Reliability in Parsing** ([2612.31361v1](https://arxiv.org/abs/2612.31361v1)) — RL / Alignment / Safety
-- **WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion** ([2612.31360v1](https://arxiv.org/abs/2612.31360v1)) — RL / Alignment / Safety
-- **Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts** ([2612.31348v1](https://arxiv.org/abs/2612.31348v1)) — RL / Alignment / Safety
-- **AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning** ([2612.31345v1](https://arxiv.org/abs/2612.31345v1)) — LLM Reasoning / Test-time Compute
-- **FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones** ([2612.31333v1](https://arxiv.org/abs/2612.31333v1)) — LLM Reasoning / Test-time Compute
-- **SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions** ([2612.31328v1](https://arxiv.org/abs/2612.31328v1)) — LLM Reasoning / Test-time Compute
-- **A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach** ([2612.31324v1](https://arxiv.org/abs/2612.31324v1)) — LLM Reasoning / Test-time Compute
+- **Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions** ([2612.41457v1](https://arxiv.org/abs/2612.41457v1)) — Multimodal / World Models
+- **One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction** ([2612.41456v1](https://arxiv.org/abs/2612.41456v1)) — Multimodal / World Models
+- **WorldShop: Training-Free Scene Editing for Interactive World Models** ([2612.41455v1](https://arxiv.org/abs/2612.41455v1)) — Multimodal / World Models
+- **WAM Beats VLA on Most Tasks in a Controlled Comparison** ([2612.41454v1](https://arxiv.org/abs/2612.41454v1)) — Multimodal / World Models
+- **RSIBench: Can AI Agents Improve Their Own Harnesses?** ([2612.41450v1](https://arxiv.org/abs/2612.41450v1)) — Agentic AI / Deep Research Systems
+- **Strongly Language-Centric Causal World Models** ([2612.41447v1](https://arxiv.org/abs/2612.41447v1)) — Multimodal / World Models
+- **RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents** ([2612.41437v1](https://arxiv.org/abs/2612.41437v1)) — LLM Reasoning / Test-time Compute
+- **Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure** ([2612.41435v1](https://arxiv.org/abs/2612.41435v1)) — LLM Reasoning / Test-time Compute
 
 ## Weekly digests
 
+- [Frontier AI Weekly 2026-W53](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W53.md)
 - [Frontier AI Weekly 2026-W52](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W52.md)
 - [Frontier AI Weekly 2026-W51](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W51.md)
 - [Frontier AI Weekly 2026-W50](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W50.md)
-- [Frontier AI Weekly 2026-W49](https://github.com/pengpengyi92/p-research/blob/main/data/weekly/2026-W49.md)
 
 ## Publications
 

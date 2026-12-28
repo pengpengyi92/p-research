@@ -1,14 +1,14 @@
 # HKU Computer Science (CS / CDS) — Research Group Distillation
 
-> Generated 2026-12-21 · scope: AI / Quant · 7 papers classified from 8 recent works.
+> Generated 2026-12-28 · scope: AI / Quant · 7 papers classified from 8 recent works.
 
 ## Method mix
 
 - VLM: 2
 - Deep Research: 2
 - RLVR / GRPO: 1
-- Multi-Agent: 1
 - Interpretability: 1
+- Multi-Agent: 1
 
 ## Top authors (on matched works; includes co-authors)
 
@@ -29,13 +29,13 @@
 
 ## Recent AI/Quant papers
 
-- **TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks** (2025-01, cited 637) — —
-- **Graph Neural Networks for Graphs With Heterophily: A Survey** (2026-04, cited 362) — —
-- **Causal Machine Learning: A Survey and Open Problems** (2025-06, cited 360) — RLVR / GRPO
-- **Large multimodal agents: a survey** (2025-11, cited 288) — VLM
-- **AI-Researcher: Autonomous Scientific Innovation** (2025-01, cited 274) — Multi-Agent, Deep Research
-- **Large language models meet NLP: a survey** (2026-03, cited 271) — Deep Research
-- **LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights** (2025-11, cited 268) — Interpretability, VLM
+- **TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks** (2025-01, cited 656) — —
+- **Graph Neural Networks for Graphs With Heterophily: A Survey** (2026-04, cited 366) — —
+- **Causal Machine Learning: A Survey and Open Problems** (2025-06, cited 364) — RLVR / GRPO
+- **Large multimodal agents: a survey** (2025-11, cited 291) — VLM
+- **LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights** (2025-11, cited 291) — Interpretability, VLM
+- **AI-Researcher: Autonomous Scientific Innovation** (2025-01, cited 278) — Multi-Agent, Deep Research
+- **Large language models meet NLP: a survey** (2026-03, cited 275) — Deep Research
 
 ---
 _Distilled from OpenAlex affiliation search; institutional attribution follows each work's authorship metadata._
